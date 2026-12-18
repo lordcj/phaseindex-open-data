@@ -10,7 +10,7 @@
   },
   "biologicsCount": 37,
   "biologicsCliffs2026to2032": 22,
-  "secBiotechsTracked": 44,
+  "secBiotechsTracked": 100,
   "cliffsByYear": {
     "2026": {
       "total": 53,
@@ -1765,7 +1765,7 @@
       "genericCount": 14
     }
   ],
-  "indicationsCount": 24,
+  "indicationsCount": 60,
   "totalTrialsGlobal": 616910,
-  "totalTerminatedAcross24": 13940
+  "totalTerminatedAcross24": 24470
 }

@@ -1,0 +1,34 @@
+name: Verify Datasets & CLI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check CLI & Python syntax
+        run: |
+          node --check bin/phaseindex.mjs
+          python3 -m py_compile python/phaseindex.py
+      - name: Verify all 7 CSV datasets are non-empty and valid
+        run: |
+          python3 -c "
+          import csv, glob
+          files = sorted(glob.glob('datasets/*.csv'))
+          assert len(files) >= 7, f'Expected >=7 CSVs, got {len(files)}'
+          for f in files:
+              with open(f, newline='', encoding='utf-8') as fh:
+                  rows = list(csv.reader(fh))
+                  assert len(rows) > 10, f'{f} too short ({len(rows)})'
+                  print(f'OK {f}: {len(rows)-1} rows')
+          "

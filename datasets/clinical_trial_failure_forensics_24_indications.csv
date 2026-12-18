@@ -2,24 +2,60 @@ Indication,Therapeutic_Area,Termination_Rate_Pct,Terminated_or_Withdrawn,Complet
 Non-Small Cell Lung Cancer,Oncology,29.7,1403,3313,2030,124,34%,4%,16%,12%,https://phaseindex.cloud.run/indication/non-small-cell-lung-cancer
 Acute Myeloid Leukemia,Oncology,28.7,785,1950,871,80,30%,6%,12%,12%,https://phaseindex.cloud.run/indication/acute-myeloid-leukemia
 Melanoma,Oncology,28.6,709,1769,778,90,30%,0%,12%,22%,https://phaseindex.cloud.run/indication/melanoma
+Myelofibrosis,Hematology,28.5,132,331,151,64,36%,2%,6%,18%,https://phaseindex.cloud.run/indication/myelofibrosis
+Chronic Lymphocytic Leukemia,Hematology,27.1,522,1404,424,78,36%,2%,8%,14%,https://phaseindex.cloud.run/indication/chronic-lymphocytic-leukemia
+Diffuse Large B-Cell Lymphoma,Hematology,27,362,979,448,60,32%,4%,10%,22%,https://phaseindex.cloud.run/indication/diffuse-large-b-cell-lymphoma
 Multiple Myeloma,Oncology,26.9,676,1835,932,49,28%,2%,6%,10%,https://phaseindex.cloud.run/indication/multiple-myeloma
+Renal Cell Carcinoma,Oncology,26.9,476,1294,606,87,18%,4%,18%,8%,https://phaseindex.cloud.run/indication/renal-cell-carcinoma
 Pancreatic Cancer,Oncology,26.7,731,2006,1263,87,32%,2%,4%,14%,https://phaseindex.cloud.run/indication/pancreatic-cancer
 Glioblastoma,Oncology,26.6,379,1044,501,80,30%,2%,6%,14%,https://phaseindex.cloud.run/indication/glioblastoma
+Liver Cancer (HCC),Oncology,25.4,475,1392,887,84,34%,2%,14%,10%,https://phaseindex.cloud.run/indication/hepatocellular-carcinoma
+Bladder Cancer,Oncology,25,311,935,622,463,36%,4%,12%,20%,https://phaseindex.cloud.run/indication/bladder-cancer
 Crohn's Disease,Immunology,23.6,294,954,428,140,36%,0%,8%,14%,https://phaseindex.cloud.run/indication/crohns-disease
 Systemic Lupus Erythematosus,Immunology,23.4,178,583,383,72,32%,4%,8%,20%,https://phaseindex.cloud.run/indication/lupus-sle
+Head and Neck Cancer,Oncology,23.2,1064,3523,2134,109,22%,2%,14%,16%,https://phaseindex.cloud.run/indication/head-and-neck-cancer
 Prostate Cancer,Oncology,22.5,1025,3535,1899,150,34%,0%,10%,26%,https://phaseindex.cloud.run/indication/prostate-cancer
+Pulmonary Arterial Hypertension,Cardiology,22.4,298,1031,353,100,44%,4%,12%,14%,https://phaseindex.cloud.run/indication/pulmonary-arterial-hypertension
+Ovarian Cancer,Oncology,22.2,704,2468,1130,150,26%,4%,20%,18%,https://phaseindex.cloud.run/indication/ovarian-cancer
+Sickle Cell Disease,Hematology,21.9,182,649,236,53,44%,12%,4%,10%,https://phaseindex.cloud.run/indication/sickle-cell-disease
 Ulcerative Colitis,Immunology,21.8,248,892,402,189,36%,6%,10%,16%,https://phaseindex.cloud.run/indication/ulcerative-colitis
+Systemic Sclerosis (Scleroderma),Immunology,21.5,98,357,199,35,40%,2%,4%,10%,https://phaseindex.cloud.run/indication/systemic-sclerosis
+Duchenne Muscular Dystrophy,Rare Disease,20.8,65,247,119,30,14%,22%,14%,16%,https://phaseindex.cloud.run/indication/duchenne-muscular-dystrophy
+Hidradenitis Suppurativa,Immunology,20.5,33,128,88,150,21%,6%,12%,12%,https://phaseindex.cloud.run/indication/hidradenitis-suppurativa
 Breast Cancer,Oncology,20.2,1991,7878,3781,160,30%,0%,8%,12%,https://phaseindex.cloud.run/indication/breast-cancer
+Colorectal Cancer,Oncology,20.2,1116,4408,2222,110,18%,4%,6%,24%,https://phaseindex.cloud.run/indication/colorectal-cancer
+Gastric Cancer,Oncology,19.8,384,1560,1029,100,26%,8%,10%,20%,https://phaseindex.cloud.run/indication/gastric-cancer
+ALS (Lou Gehrig Disease),Neurology,18.9,109,467,243,60,16%,20%,6%,8%,https://phaseindex.cloud.run/indication/als
+IgA Nephropathy,Nephrology,18.9,24,103,99,67,25%,4%,8%,21%,https://phaseindex.cloud.run/indication/iga-nephropathy
 Heart Failure,Cardiology,18.4,877,3893,1391,520,40%,2%,2%,16%,https://phaseindex.cloud.run/indication/heart-failure
+Myasthenia Gravis,Rare Disease,18.4,27,120,125,66,33%,4%,0%,33%,https://phaseindex.cloud.run/indication/myasthenia-gravis
 Idiopathic Pulmonary Fibrosis,Pulmonology,18.3,77,344,123,298,28%,10%,8%,10%,https://phaseindex.cloud.run/indication/idiopathic-pulmonary-fibrosis
+Age-Related Macular Degeneration,Ophthalmology,17.6,254,1193,313,104,18%,14%,2%,14%,https://phaseindex.cloud.run/indication/age-related-macular-degeneration
+Epilepsy,Neurology,17.5,274,1294,503,120,38%,2%,2%,12%,https://phaseindex.cloud.run/indication/epilepsy
+Alopecia Areata,Dermatology,17.1,69,335,147,80,26%,4%,6%,16%,https://phaseindex.cloud.run/indication/alopecia-areata
+Atrial Fibrillation,Cardiology,15.9,379,2007,752,160,46%,2%,2%,8%,https://phaseindex.cloud.run/indication/atrial-fibrillation
 Alzheimer's Disease,Neurology,15.6,432,2334,893,103,30%,8%,2%,20%,https://phaseindex.cloud.run/indication/alzheimers-disease
+Vitiligo,Dermatology,15.4,25,137,73,66,20%,4%,4%,20%,https://phaseindex.cloud.run/indication/vitiligo
+Diabetic Retinopathy,Ophthalmology,14.7,100,580,131,244,26%,4%,4%,10%,https://phaseindex.cloud.run/indication/diabetic-retinopathy
+Huntington's Disease,Neurology,14.6,29,169,60,90,14%,28%,7%,10%,https://phaseindex.cloud.run/indication/huntingtons-disease
+Multiple Sclerosis,Neurology,14.6,380,2227,660,240,44%,2%,2%,12%,https://phaseindex.cloud.run/indication/multiple-sclerosis
 MASH / NASH,Hepatology,14.1,155,941,355,120,32%,8%,6%,24%,https://phaseindex.cloud.run/indication/mash-nash
 Rheumatoid Arthritis,Immunology,14.1,379,2312,455,140,26%,8%,8%,16%,https://phaseindex.cloud.run/indication/rheumatoid-arthritis
 Major Depressive Disorder,Psychiatry,14,367,2254,640,112,50%,4%,2%,20%,https://phaseindex.cloud.run/indication/depression-mdd
 Atopic Dermatitis,Immunology,13.9,177,1100,291,200,32%,10%,8%,22%,https://phaseindex.cloud.run/indication/atopic-dermatitis
 Chronic Kidney Disease,Nephrology,13.8,528,3311,848,100,30%,4%,4%,12%,https://phaseindex.cloud.run/indication/chronic-kidney-disease
 Cystic Fibrosis,Rare Disease,13.8,184,1153,213,120,38%,4%,0%,12%,https://phaseindex.cloud.run/indication/cystic-fibrosis
+Endometriosis,Women's Health,13.8,70,436,200,150,32%,2%,8%,10%,https://phaseindex.cloud.run/indication/endometriosis
+Hemophilia,Hematology,13.7,96,605,153,77,20%,2%,14%,12%,https://phaseindex.cloud.run/indication/hemophilia
+Osteoarthritis,Rheumatology,13.7,576,3633,974,132,30%,2%,8%,18%,https://phaseindex.cloud.run/indication/osteoarthritis
+Hypertrophic Cardiomyopathy,Cardiology,13.4,25,161,118,500,28%,12%,0%,20%,https://phaseindex.cloud.run/indication/hypertrophic-cardiomyopathy
 Parkinson's Disease,Neurology,13.3,413,2703,934,45,28%,6%,10%,12%,https://phaseindex.cloud.run/indication/parkinsons-disease
+Bipolar Disorder,Psychiatry,13.3,197,1288,280,120,42%,0%,4%,16%,https://phaseindex.cloud.run/indication/bipolar-disorder
+Migraine,Neurology,13.2,165,1089,248,130,34%,8%,8%,12%,https://phaseindex.cloud.run/indication/migraine
+Schizophrenia,Psychiatry,12.4,385,2728,480,120,32%,0%,6%,20%,https://phaseindex.cloud.run/indication/schizophrenia
+COPD,Pulmonology,12.1,548,3980,749,80,42%,0%,4%,10%,https://phaseindex.cloud.run/indication/copd
+Severe Asthma,Pulmonology,11.1,450,3589,540,192,38%,4%,4%,10%,https://phaseindex.cloud.run/indication/asthma
 Plaque Psoriasis,Immunology,10.5,198,1689,330,200,30%,4%,6%,22%,https://phaseindex.cloud.run/indication/psoriasis
+Dry Eye Disease,Ophthalmology,9.8,126,1154,219,150,30%,10%,2%,20%,https://phaseindex.cloud.run/indication/dry-eye-disease
 Type 2 Diabetes,Metabolic,9.4,829,7986,1333,250,32%,0%,2%,18%,https://phaseindex.cloud.run/indication/type-2-diabetes
 Obesity,Metabolic,8.7,905,9485,2320,133,30%,0%,0%,12%,https://phaseindex.cloud.run/indication/obesity
