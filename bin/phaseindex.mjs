@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const BASE = process.env.PHASEINDEX_API || 'https://phaseindex-678781695662.us-east1.run.app';
+const BASE = process.env.PHASEINDEX_API || 'https://phaseindex.cloud.run';
 const args = process.argv.slice(2);
 const cmd = (args[0] || 'help').toLowerCase();
 

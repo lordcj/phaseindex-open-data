@@ -1,5 +1,5 @@
 {
-  "livePlatform": "https://phaseindex-678781695662.us-east1.run.app",
+  "livePlatform": "https://phaseindex.cloud.run",
   "orangeBook": {
     "ndaAssets": 2835,
     "activeNdaAssets": 2589,
@@ -8,6 +8,9 @@
     "cliffs2026to2030ZeroGeneric": 149,
     "uniqueGenericProtectedIngredients": 1217
   },
+  "biologicsCount": 37,
+  "biologicsCliffs2026to2032": 22,
+  "secBiotechsTracked": 44,
   "cliffsByYear": {
     "2026": {
       "total": 53,
