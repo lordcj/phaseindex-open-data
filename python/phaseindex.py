@@ -47,6 +47,19 @@ def biotech_runway() -> dict:
     return _get_json("/api/runway")
 
 
+def ema_medicines(year: int | None = None, med_type: str = "innovator", query: str = "", limit: int = 120) -> dict:
+    """European Union (EMA) centrally authorised human medicines, biosimilars, ATMPs & 10-year (8+2) exclusivity floors."""
+    params = {"type": med_type, "q": query, "limit": limit}
+    if year is not None:
+        params["year"] = year
+    return _get_json(f"/api/ema?{urllib.parse.urlencode(params)}")
+
+
+def global_geographies() -> dict:
+    """25-country global clinical trial saturation, Phase 3 density & termination rate benchmarks."""
+    return _get_json("/api/geographies")
+
+
 def indication_forensics(disease: str) -> dict:
     """Live ClinicalTrials.gov v2 termination rate, active competition, and classified WhyStopped root causes."""
     return _get_json(f"/api/indication/{urllib.parse.quote(disease)}")
@@ -66,9 +79,14 @@ def stress_test_protocol(condition: str, phase: str = "PHASE2", target_enrollmen
 
 if __name__ == "__main__":
     c = patent_cliffs(2027, zero_generic_only=True, limit=5)
-    print(f"2027 Zero-Generic FDA Patent Cliffs ({c['total']} total):")
+    print(f"2027 Zero-Generic US FDA Patent Cliffs ({c['total']} total):")
     for item in c["items"]:
         print(f"  - {item['tradeName']} ({item['ingredient']}) | LOE {item['primaryLoeDate']} | {item['patentCount']} patents")
+
+    eu = ema_medicines(year=2027, limit=5)
+    print(f"\n2027 EU EMA 10-Year (8+2) Cliffs ({eu['total']} total):")
+    for item in eu["items"]:
+        print(f"  - {item['n']} ({item['sub']}) | EU Floor {item['ex']} | {item['gc']}G / {item['bc']}B")
 
     rw = biotech_runway()
     print(f"\nSEC EDGAR Biotech Runway: {rw['companyCount']} public biotechs ({rw['under24MonthsRunway']} under 24mo runway)")

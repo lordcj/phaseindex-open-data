@@ -20,12 +20,12 @@ jobs:
         run: |
           node --check bin/phaseindex.mjs
           python3 -m py_compile python/phaseindex.py
-      - name: Verify all 7 CSV datasets are non-empty and valid
+      - name: Verify all 9 CSV datasets are non-empty and valid
         run: |
           python3 -c "
           import csv, glob
           files = sorted(glob.glob('datasets/*.csv'))
-          assert len(files) >= 7, f'Expected >=7 CSVs, got {len(files)}'
+          assert len(files) >= 9, f'Expected >=9 CSVs, got {len(files)}'
           for f in files:
               with open(f, newline='', encoding='utf-8') as fh:
                   rows = list(csv.reader(fh))

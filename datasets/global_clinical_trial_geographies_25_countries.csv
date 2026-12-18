@@ -1,0 +1,26 @@
+Rank,Country,Region,Regulator,Recruiting_Industry,Industry_Share_Pct,Recruiting_Phase3_Industry,Recruiting_Total,Completed_Total,Terminated_Total,Termination_Rate_Pct,PhaseIndex_URL
+1,United States,North America,FDA,4989,22.6,1114,22080,122352,27565,18.4,https://phaseindex.cloud.run/geographies
+2,China,Asia-Pacific,NMPA,3166,26.7,866,11869,16989,1705,9.1,https://phaseindex.cloud.run/geographies
+3,Spain,Europe (EU),EMA / AEMPS,1660,52.6,655,3154,14781,2510,14.5,https://phaseindex.cloud.run/geographies
+4,Germany,Europe (EU),EMA / BfArM,1440,49.7,561,2898,18212,2995,14.1,https://phaseindex.cloud.run/geographies
+5,France,Europe (EU),EMA / ANSM,1432,23.6,532,6072,24054,4495,15.7,https://phaseindex.cloud.run/geographies
+6,United Kingdom,Europe,MHRA,1415,49.3,563,2872,17730,2897,14,https://phaseindex.cloud.run/geographies
+7,Australia,Asia-Pacific,TGA,1364,74.7,484,1825,7149,1536,17.7,https://phaseindex.cloud.run/geographies
+8,Italy,Europe (EU),EMA / AIFA,1287,31.8,567,4053,13627,2147,13.6,https://phaseindex.cloud.run/geographies
+9,Canada,North America,Health Canada,1143,32.5,527,3518,19493,3600,15.6,https://phaseindex.cloud.run/geographies
+10,South Korea,Asia-Pacific,MFDS,1094,57.6,475,1899,10293,1292,11.2,https://phaseindex.cloud.run/geographies
+11,Japan,Asia-Pacific,PMDA,993,84.2,513,1179,5979,773,11.4,https://phaseindex.cloud.run/geographies
+12,Poland,Europe (EU),EMA / URPL,927,66.2,524,1401,7021,1246,15.1,https://phaseindex.cloud.run/geographies
+13,Belgium,Europe (EU),EMA / FAMHP,766,44,377,1742,9242,1646,15.1,https://phaseindex.cloud.run/geographies
+14,Taiwan,Asia-Pacific,TFDA,666,42.5,360,1568,6477,842,11.5,https://phaseindex.cloud.run/geographies
+15,Netherlands,Europe (EU),EMA / CBG,659,37.1,306,1777,8835,1529,14.8,https://phaseindex.cloud.run/geographies
+16,Brazil,Latin America,ANVISA,628,54.1,406,1160,6647,827,11.1,https://phaseindex.cloud.run/geographies
+17,Israel,Middle East,MOH Israel,533,57.6,280,926,5056,1142,18.4,https://phaseindex.cloud.run/geographies
+18,Czechia,Europe (EU),EMA / SUKL,487,60.5,301,805,4434,758,14.6,https://phaseindex.cloud.run/geographies
+19,Turkey,EMEA,TITCK,417,16.5,271,2530,19044,480,2.5,https://phaseindex.cloud.run/geographies
+20,Austria,Europe (EU),EMA / BASG,396,46.3,220,855,4743,788,14.2,https://phaseindex.cloud.run/geographies
+21,Denmark,Europe (EU),EMA / DKMA,377,26.9,198,1401,7918,913,10.3,https://phaseindex.cloud.run/geographies
+22,Switzerland,Europe,Swissmedic,349,25.7,148,1356,6497,1077,14.2,https://phaseindex.cloud.run/geographies
+23,Sweden,Europe (EU),EMA / MPA,305,24.4,165,1251,6072,743,10.9,https://phaseindex.cloud.run/geographies
+24,Mexico,Latin America,COFEPRIS,301,62.3,221,483,3649,609,14.3,https://phaseindex.cloud.run/geographies
+25,India,Asia-Pacific,CDSCO,294,47.3,196,621,4224,490,10.4,https://phaseindex.cloud.run/geographies

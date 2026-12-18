@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>State of US Drug Patent Cliffs &amp; Clinical Trial Failures (Dec 2026) — PhaseIndex Open Data</title>
-  <meta name="description" content="Empirical analysis of 49,166 FDA Orange Book records, 360 upcoming 2026–2030 patent cliffs (149 zero-generic), top 30 patent thickets, and 13,940 terminated clinical trials." />
+  <title>Global Drug Patent Cliffs (US FDA + EU EMA), Biotech Runway &amp; Trial Forensics (Dec 2026) — PhaseIndex</title>
+  <meta name="description" content="Open empirical audit of 49,166 US FDA Orange Book rows, 1,575 EU EMA authorised medicines, 25 global clinical trial countries, 100 SEC biotech cash runways, and 24,470 terminated trials." />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet" />
   <style>
     :root { --bg:#f7f6f2; --surface:#fff; --border:#e3dfd5; --ink:#14191f; --muted:#525b65; --forest:#0f5132; --crimson:#b42318; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.6; }
-    .wrap { max-width:940px; margin:0 auto; padding:40px 24px 72px; }
+    .wrap { max-width:960px; margin:0 auto; padding:40px 24px 72px; }
     .kicker { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--forest); }
     h1 { font-family:'Newsreader',serif; font-size:clamp(30px,4vw,44px); line-height:1.12; margin:10px 0 14px; letter-spacing:-0.02em; }
     h2 { font-family:'Newsreader',serif; font-size:24px; margin:34px 0 10px; }
@@ -33,24 +33,26 @@
 </head>
 <body>
   <main class="wrap">
-    <div class="kicker">PHASEINDEX OPEN EMPIRICAL REPORT · DEC 2026</div>
-    <h1>US Drug Patent Cliffs, Patent Thickets &amp; Clinical Trial Failure Forensics</h1>
-    <p>An open, reproducible empirical audit of <strong>49,166 US FDA Orange Book product listings</strong>, <strong>22,833 active patents</strong>, and <strong>616,910 ClinicalTrials.gov v2 studies</strong>. Built so biotech teams, generics/API manufacturers, CROs, and analysts can inspect verified primary-source records without a $50,000 enterprise contract.</p>
+    <div class="kicker">PHASEINDEX GLOBAL EMPIRICAL REPORT · DEC 2026 · V2.5</div>
+    <h1>Global Drug Patent Cliffs (US FDA + EU EMA), Biotech Cash Runway &amp; Trial Forensics</h1>
+    <p>An open, reproducible empirical audit uniting <strong>49,166 US FDA Orange Book rows</strong>, <strong>1,575 centrally authorised EU EMA medicines</strong>, <strong>37 US BLA biologics</strong>, <strong>100 SEC EDGAR biotech cash runways</strong>, <strong>OpenTargets molecular targets</strong>, and <strong>616,910 ClinicalTrials.gov v2 studies across 25 countries</strong>.</p>
     <div class="cta-row">
       <a class="btn btn-p" href="https://phaseindex.cloud.run">Launch Live PhaseIndex Platform &rarr;</a>
-      <a class="btn btn-s" href="https://phaseindex.cloud.run/patent-cliffs/2027">Explore 2027 Patent Cliffs</a>
-      <a class="btn btn-s" href="https://phaseindex.cloud.run/stress-test">Protocol Competition Stress-Tester</a>
-      <a class="btn btn-s" href="https://github.com/lordcj/phaseindex-open-data">Download Raw CSVs on GitHub</a>
+      <a class="btn btn-s" href="https://phaseindex.cloud.run/patent-cliffs/2027">US 2027 Cliffs</a>
+      <a class="btn btn-s" href="https://phaseindex.cloud.run/eu-ema">EU EMA Index (1,575)</a>
+      <a class="btn btn-s" href="https://phaseindex.cloud.run/geographies">25-Country Trial Index</a>
+      <a class="btn btn-s" href="https://phaseindex.cloud.run/runway">100 Biotech Runways</a>
+      <a class="btn btn-s" href="https://github.com/lordcj/phaseindex-open-data">Download 9 Raw CSVs on GitHub</a>
     </div>
 
     <div class="grid">
-      <div class="card"><div class="label">2026–2030 Patent Cliffs</div><div class="val">360</div><div class="label">Active NDA drugs reaching LOE</div></div>
-      <div class="card"><div class="label">Zero-Generic Opportunities</div><div class="val" style="color:var(--forest)">149</div><div class="label">41.4% have 0 approved ANDAs</div></div>
-      <div class="card"><div class="label">Deepest Patent Thicket</div><div class="val">154</div><div class="label">Auvelity (0 Drug Substance pat.)</div></div>
-      <div class="card"><div class="label">Terminated Trials Audited</div><div class="val" style="color:var(--crimson)">13,940</div><div class="label">Across 24 major indications</div></div>
+      <div class="card"><div class="label">US 2026–2030 Cliffs</div><div class="val">360</div><div class="label">149 (41.4%) have 0 ANDAs</div></div>
+      <div class="card"><div class="label">EU EMA Authorised Meds</div><div class="val" style="color:var(--forest)">1,575</div><div class="label">155 biosimilars · 245 2026–30 cliffs</div></div>
+      <div class="card"><div class="label">SEC Biotech Runways</div><div class="val">100</div><div class="label">63 burning · 25 under 24mo</div></div>
+      <div class="card"><div class="label">Terminated Trials Audited</div><div class="val" style="color:var(--crimson)">24,470</div><div class="label">Across 60 flagship indications</div></div>
     </div>
 
-    <h2>1. The 2026–2032 FDA Patent Cliff Wave</h2>
+    <h2>1. The 2026–2032 US FDA Patent Cliff Wave</h2>
     <table>
       <thead><tr><th>LOE Year</th><th>Active NDA Cliffs</th><th>Zero-Generic Gaps</th><th>Core Drug Substance Cliffs</th><th>Interactive Report</th></tr></thead>
       <tbody>
@@ -64,7 +66,24 @@
       </tbody>
     </table>
 
-    <h2>2. America's Top Active Small-Molecule Patent Thickets</h2>
+    <h2>2. Global Clinical Trial Geographies (25 Countries Benchmarked)</h2>
+    <table>
+      <thead><tr><th>Country</th><th>Regulator</th><th>Industry Recruiting</th><th>Industry Phase 3</th><th>Termination Rate</th></tr></thead>
+      <tbody>
+        <tr><td>United States</td><td class="mono">FDA</td><td class="mono">4,989 (22.6%)</td><td class="mono">1,114</td><td class="mono" style="color:var(--crimson)">18.4%</td></tr>
+        <tr><td>China</td><td class="mono">NMPA</td><td class="mono">3,166 (26.7%)</td><td class="mono">866</td><td class="mono" style="color:var(--forest)">9.1%</td></tr>
+        <tr><td>Spain (#1 EU)</td><td class="mono">EMA / AEMPS</td><td class="mono">1,660 (52.6%)</td><td class="mono">655</td><td class="mono">14.5%</td></tr>
+        <tr><td>Germany</td><td class="mono">EMA / BfArM</td><td class="mono">1,440 (49.7%)</td><td class="mono">561</td><td class="mono">14.1%</td></tr>
+        <tr><td>United Kingdom</td><td class="mono">MHRA</td><td class="mono">1,415 (49.3%)</td><td class="mono">563</td><td class="mono">14.0%</td></tr>
+        <tr><td>Australia</td><td class="mono">TGA</td><td class="mono">1,364 (74.7%)</td><td class="mono">484</td><td class="mono">17.7%</td></tr>
+        <tr><td>South Korea (#10)</td><td class="mono">MFDS</td><td class="mono">1,094 (57.6%)</td><td class="mono">475</td><td class="mono" style="color:var(--forest)">11.2%</td></tr>
+        <tr><td>Japan</td><td class="mono">PMDA</td><td class="mono">1,036 (79.3%)</td><td class="mono">530</td><td class="mono" style="color:var(--forest)">11.4%</td></tr>
+        <tr><td>India</td><td class="mono">CDSCO</td><td class="mono">294 (47.3%)</td><td class="mono">196 (67% P3)</td><td class="mono" style="color:var(--forest)">10.4%</td></tr>
+      </tbody>
+    </table>
+    <p><a class="link" href="https://phaseindex.cloud.run/geographies">Explore all 25 global clinical trial jurisdictions &rarr;</a></p>
+
+    <h2>3. America's Top Active Small-Molecule Patent Thickets</h2>
     <table>
       <thead><tr><th>Rank</th><th>Trade Name</th><th>Sponsor</th><th>Active Patents (DS)</th><th>Latest Patent</th><th>Generics</th></tr></thead>
       <tbody>
@@ -78,9 +97,9 @@
       </tbody>
     </table>
 
-    <h2>3. Clinical Trial Termination Rates (Highest-Risk Indications)</h2>
+    <h2>4. Clinical Trial Failure Forensics (60 Major Indications)</h2>
     <p>Oncology dominates clinical trial attrition: <strong>Non-Small Cell Lung Cancer (29.7%)</strong>, <strong>Acute Myeloid Leukemia (28.7%)</strong>, <strong>Melanoma (28.6%)</strong>, <strong>Multiple Myeloma (26.9%)</strong>, <strong>Pancreatic Cancer (26.7%)</strong>, and <strong>Glioblastoma (26.6%)</strong>. By contrast, metabolic indications show far lower historical termination rates (<strong>Obesity 8.7%</strong>, <strong>Type 2 Diabetes 9.4%</strong>).</p>
-    <p><a class="link" href="https://phaseindex.cloud.run/indication/non-small-cell-lung-cancer">Explore full 24-indication Clinical Trial Failure Forensics &rarr;</a></p>
+    <p><a class="link" href="https://phaseindex.cloud.run/indication/non-small-cell-lung-cancer">Explore full 60-indication Clinical Trial Failure Forensics &rarr;</a></p>
   </main>
 </body>
 </html>

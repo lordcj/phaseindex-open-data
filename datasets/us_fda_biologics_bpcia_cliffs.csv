@@ -1,38 +1,38 @@
 BLA_No,Brand_Name,Non_Proprietary,Sponsor,Therapeutic_Area,Modality,Original_Approval_Date,BPCIA_12y_Floor,Biosimilar_BLAs_Detected,PhaseIndex_URL
-BLA125057,HUMIRA,ADALIMUMAB,ABBVIE INC,Immunology,Anti-TNFα mAb,2002-12-31,2014-12-31,10,https://phaseindex.cloud.run/biologics
-BLA103976,XOLAIR,OMALIZUMAB,GENENTECH,Immunology,Anti-IgE mAb,2003-06-20,2015-06-20,1,https://phaseindex.cloud.run/biologics
-BLA125166,SOLIRIS,ECULIZUMAB,ALEXION PHARM,Rare Disease,Anti-C5 mAb,2007-03-16,2019-03-16,2,https://phaseindex.cloud.run/biologics
-BLA125261,STELARA,USTEKINUMAB,CENTOCOR ORTHO BIOTECH INC,Immunology,Anti-IL-12/23 mAb,2009-09-25,2021-09-25,11,https://phaseindex.cloud.run/biologics
-BLA125326,KESIMPTA,OFATUMUMAB,NOVARTIS,Neurology,Anti-CD20 mAb,2009-10-26,2021-10-26,0,https://phaseindex.cloud.run/biologics
-BLA125276,ACTEMRA,TOCILIZUMAB,GENENTECH,Immunology,Anti-IL-6R mAb,2010-01-08,2022-01-08,6,https://phaseindex.cloud.run/biologics
-BLA125320,PROLIA,DENOSUMAB,AMGEN,Endocrinology,Anti-RANKL mAb,2010-06-01,2022-06-01,13,https://phaseindex.cloud.run/biologics
-BLA125370,BENLYSTA,BELIMUMAB,HUMAN GENOME SCIENCES INC.,Immunology,Anti-BLyS mAb,2011-03-09,2023-03-09,1,https://phaseindex.cloud.run/biologics
-BLA125387,EYLEA,AFLIBERCEPT,REGENERON PHARMACEUTICALS,Ophthalmology,VEGF Trap Fusion,2011-11-18,2023-11-18,9,https://phaseindex.cloud.run/biologics
-BLA125409,PERJETA,PERTUZUMAB,GENENTECH,Oncology,Anti-HER2 mAb,2012-06-08,2024-06-08,3,https://phaseindex.cloud.run/biologics
-BLA125427,KADCYLA,ADO-TRASTUZUMAB EMTANSINE,GENENTECH,Oncology,HER2 ADC,2013-02-22,2025-02-22,0,https://phaseindex.cloud.run/biologics
-BLA125476,ENTYVIO,VEDOLIZUMAB,TAKEDA PHARMS USA,Immunology,Anti-α4β7 Integrin mAb,2014-05-20,2026-05-20,2,https://phaseindex.cloud.run/biologics
-BLA125514,KEYTRUDA,PEMBROLIZUMAB,MERCK SHARP DOHME,Oncology,Anti-PD-1 mAb,2014-09-04,2026-09-04,1,https://phaseindex.cloud.run/biologics
-BLA125554,OPDIVO,NIVOLUMAB,BRISTOL MYERS SQUIBB,Oncology,Anti-PD-1 mAb,2014-12-22,2026-12-22,4,https://phaseindex.cloud.run/biologics
-BLA125504,COSENTYX,SECUKINUMAB,NOVARTIS PHARMS CORP,Immunology,Anti-IL-17A mAb,2015-01-21,2027-01-21,1,https://phaseindex.cloud.run/biologics
-BLA125559,PRALUENT,ALIROCUMAB,REGENERON PHARMACEUTICALS,Cardiology,Anti-PCSK9 mAb,2015-07-24,2027-07-24,0,https://phaseindex.cloud.run/biologics
-BLA125522,REPATHA,EVOLOCUMAB,AMGEN INC,Cardiology,Anti-PCSK9 mAb,2015-08-27,2027-08-27,0,https://phaseindex.cloud.run/biologics
-BLA125526,NUCALA,MEPOLIZUMAB,GLAXOSMITHKLINE LLC,Pulmonology,Anti-IL-5 mAb,2015-11-04,2027-11-04,1,https://phaseindex.cloud.run/biologics
-BLA761036,DARZALEX,DARATUMUMAB,JANSSEN BIOTECH,Oncology,Anti-CD38 mAb,2015-11-16,2027-11-16,1,https://phaseindex.cloud.run/biologics
-BLA125521,TALTZ,IXEKIZUMAB,ELI LILLY AND CO,Immunology,Anti-IL-17A mAb,2016-03-22,2028-03-22,0,https://phaseindex.cloud.run/biologics
-BLA761034,TECENTRIQ,ATEZOLIZUMAB,GENENTECH INC,Oncology,Anti-PD-L1 mAb,2016-05-18,2028-05-18,2,https://phaseindex.cloud.run/biologics
-BLA761055,DUPIXENT,DUPILUMAB,REGENERON PHARMACEUTICALS,Immunology,Anti-IL-4Rα mAb,2017-03-28,2029-03-28,0,https://phaseindex.cloud.run/biologics
-BLA761053,OCREVUS,OCRELIZUMAB,GENENTECH INC,Neurology,Anti-CD20 mAb,2017-03-28,2029-03-28,1,https://phaseindex.cloud.run/biologics
-BLA761069,IMFINZI,DURVALUMAB,ASTRAZENECA UK LTD,Oncology,Anti-PD-L1 mAb,2017-05-01,2029-05-01,0,https://phaseindex.cloud.run/biologics
-BLA761061,TREMFYA,GUSELKUMAB,JANSSEN BIOTECH,Immunology,Anti-IL-23 mAb,2017-07-13,2029-07-13,0,https://phaseindex.cloud.run/biologics
-BLA761070,FASENRA,BENRALIZUMAB,ASTRAZENECA AB,Pulmonology,Anti-IL-5Rα mAb,2017-11-14,2029-11-14,0,https://phaseindex.cloud.run/biologics
-BLA761097,LIBTAYO,CEMIPLIMAB-RWLC,REGENERON PHARMACEUTICALS,Oncology,Anti-PD-1 mAb,2018-09-28,2030-09-28,0,https://phaseindex.cloud.run/biologics
-BLA761108,ULTOMIRIS,RAVULIZUMAB-CWVZ,ALEXION PHARM,Rare Disease,Anti-C5 mAb,2018-12-21,2030-12-21,0,https://phaseindex.cloud.run/biologics
-BLA761062,EVENITY,ROMOSOZUMAB-AQQG,AMGEN INC,Endocrinology,Anti-Sclerostin mAb,2019-04-09,2031-04-09,0,https://phaseindex.cloud.run/biologics
-BLA761105,SKYRIZI,RISANKIZUMAB-RZAA,ABBVIE INC,Immunology,Anti-IL-23 mAb,2019-04-23,2031-04-23,1,https://phaseindex.cloud.run/biologics
-BLA761137,PADCEV,ENFORTUMAB VEDOTIN-EJFV,ASTELLAS,Oncology,Nectin-4 ADC,2019-12-18,2031-12-18,0,https://phaseindex.cloud.run/biologics
-BLA761139,ENHERTU,FAM-TRASTUZUMAB DERUXTECAN-NXKI,DAIICHI SANKYO,Oncology,HER2 ADC,2019-12-20,2031-12-20,0,https://phaseindex.cloud.run/biologics
-BLA761115,TRODELVY,SACITUZUMAB GOVITECAN-HZIY,IMMUNOMEDICS INC,Oncology,Trop-2 ADC,2020-04-22,2032-04-22,0,https://phaseindex.cloud.run/biologics
-BLA761224,TEZSPIRE,TEZEPELUMAB-EKKO,ASTRAZENECA AB,Pulmonology,Anti-TSLP mAb,2021-12-17,2033-12-17,0,https://phaseindex.cloud.run/biologics
-BLA761235,VABYSMO,FARICIMAB-SVOA,GENENTECH INC,Ophthalmology,Bispecific VEGF-A/Ang-2,2022-01-28,2034-01-28,0,https://phaseindex.cloud.run/biologics
-BLA761269,LEQEMBI,LECANEMAB-IRMB,EISAI INC,Neurology,Anti-Amyloid β mAb,2023-01-06,2035-01-06,1,https://phaseindex.cloud.run/biologics
-BLA761248,KISUNLA,DONANEMAB-AZBT,ELI LILLY CO,Neurology,Anti-Amyloid β mAb,2024-07-02,2036-07-02,0,https://phaseindex.cloud.run/biologics
+BLA125057,HUMIRA,ADALIMUMAB,ABBVIE INC,Immunology,Anti-TNFα mAb,2002-12-31,2014-12-31,10,https://phaseindex.cloud.run/biologic/humira-bla125057
+BLA103976,XOLAIR,OMALIZUMAB,GENENTECH,Immunology,Anti-IgE mAb,2003-06-20,2015-06-20,1,https://phaseindex.cloud.run/biologic/xolair-bla103976
+BLA125166,SOLIRIS,ECULIZUMAB,ALEXION PHARM,Rare Disease,Anti-C5 mAb,2007-03-16,2019-03-16,2,https://phaseindex.cloud.run/biologic/soliris-bla125166
+BLA125261,STELARA,USTEKINUMAB,CENTOCOR ORTHO BIOTECH INC,Immunology,Anti-IL-12/23 mAb,2009-09-25,2021-09-25,11,https://phaseindex.cloud.run/biologic/stelara-bla125261
+BLA125326,KESIMPTA,OFATUMUMAB,NOVARTIS,Neurology,Anti-CD20 mAb,2009-10-26,2021-10-26,0,https://phaseindex.cloud.run/biologic/kesimpta-bla125326
+BLA125276,ACTEMRA,TOCILIZUMAB,GENENTECH,Immunology,Anti-IL-6R mAb,2010-01-08,2022-01-08,6,https://phaseindex.cloud.run/biologic/actemra-bla125276
+BLA125320,PROLIA,DENOSUMAB,AMGEN,Endocrinology,Anti-RANKL mAb,2010-06-01,2022-06-01,13,https://phaseindex.cloud.run/biologic/prolia-bla125320
+BLA125370,BENLYSTA,BELIMUMAB,HUMAN GENOME SCIENCES INC.,Immunology,Anti-BLyS mAb,2011-03-09,2023-03-09,1,https://phaseindex.cloud.run/biologic/benlysta-bla125370
+BLA125387,EYLEA,AFLIBERCEPT,REGENERON PHARMACEUTICALS,Ophthalmology,VEGF Trap Fusion,2011-11-18,2023-11-18,9,https://phaseindex.cloud.run/biologic/eylea-bla125387
+BLA125409,PERJETA,PERTUZUMAB,GENENTECH,Oncology,Anti-HER2 mAb,2012-06-08,2024-06-08,3,https://phaseindex.cloud.run/biologic/perjeta-bla125409
+BLA125427,KADCYLA,ADO-TRASTUZUMAB EMTANSINE,GENENTECH,Oncology,HER2 ADC,2013-02-22,2025-02-22,0,https://phaseindex.cloud.run/biologic/kadcyla-bla125427
+BLA125476,ENTYVIO,VEDOLIZUMAB,TAKEDA PHARMS USA,Immunology,Anti-α4β7 Integrin mAb,2014-05-20,2026-05-20,2,https://phaseindex.cloud.run/biologic/entyvio-bla125476
+BLA125514,KEYTRUDA,PEMBROLIZUMAB,MERCK SHARP DOHME,Oncology,Anti-PD-1 mAb,2014-09-04,2026-09-04,1,https://phaseindex.cloud.run/biologic/keytruda-bla125514
+BLA125554,OPDIVO,NIVOLUMAB,BRISTOL MYERS SQUIBB,Oncology,Anti-PD-1 mAb,2014-12-22,2026-12-22,4,https://phaseindex.cloud.run/biologic/opdivo-bla125554
+BLA125504,COSENTYX,SECUKINUMAB,NOVARTIS PHARMS CORP,Immunology,Anti-IL-17A mAb,2015-01-21,2027-01-21,1,https://phaseindex.cloud.run/biologic/cosentyx-bla125504
+BLA125559,PRALUENT,ALIROCUMAB,REGENERON PHARMACEUTICALS,Cardiology,Anti-PCSK9 mAb,2015-07-24,2027-07-24,0,https://phaseindex.cloud.run/biologic/praluent-bla125559
+BLA125522,REPATHA,EVOLOCUMAB,AMGEN INC,Cardiology,Anti-PCSK9 mAb,2015-08-27,2027-08-27,0,https://phaseindex.cloud.run/biologic/repatha-bla125522
+BLA125526,NUCALA,MEPOLIZUMAB,GLAXOSMITHKLINE LLC,Pulmonology,Anti-IL-5 mAb,2015-11-04,2027-11-04,1,https://phaseindex.cloud.run/biologic/nucala-bla125526
+BLA761036,DARZALEX,DARATUMUMAB,JANSSEN BIOTECH,Oncology,Anti-CD38 mAb,2015-11-16,2027-11-16,1,https://phaseindex.cloud.run/biologic/darzalex-bla761036
+BLA125521,TALTZ,IXEKIZUMAB,ELI LILLY AND CO,Immunology,Anti-IL-17A mAb,2016-03-22,2028-03-22,0,https://phaseindex.cloud.run/biologic/taltz-bla125521
+BLA761034,TECENTRIQ,ATEZOLIZUMAB,GENENTECH INC,Oncology,Anti-PD-L1 mAb,2016-05-18,2028-05-18,2,https://phaseindex.cloud.run/biologic/tecentriq-bla761034
+BLA761055,DUPIXENT,DUPILUMAB,REGENERON PHARMACEUTICALS,Immunology,Anti-IL-4Rα mAb,2017-03-28,2029-03-28,0,https://phaseindex.cloud.run/biologic/dupixent-bla761055
+BLA761053,OCREVUS,OCRELIZUMAB,GENENTECH INC,Neurology,Anti-CD20 mAb,2017-03-28,2029-03-28,1,https://phaseindex.cloud.run/biologic/ocrevus-bla761053
+BLA761069,IMFINZI,DURVALUMAB,ASTRAZENECA UK LTD,Oncology,Anti-PD-L1 mAb,2017-05-01,2029-05-01,0,https://phaseindex.cloud.run/biologic/imfinzi-bla761069
+BLA761061,TREMFYA,GUSELKUMAB,JANSSEN BIOTECH,Immunology,Anti-IL-23 mAb,2017-07-13,2029-07-13,0,https://phaseindex.cloud.run/biologic/tremfya-bla761061
+BLA761070,FASENRA,BENRALIZUMAB,ASTRAZENECA AB,Pulmonology,Anti-IL-5Rα mAb,2017-11-14,2029-11-14,0,https://phaseindex.cloud.run/biologic/fasenra-bla761070
+BLA761097,LIBTAYO,CEMIPLIMAB-RWLC,REGENERON PHARMACEUTICALS,Oncology,Anti-PD-1 mAb,2018-09-28,2030-09-28,0,https://phaseindex.cloud.run/biologic/libtayo-bla761097
+BLA761108,ULTOMIRIS,RAVULIZUMAB-CWVZ,ALEXION PHARM,Rare Disease,Anti-C5 mAb,2018-12-21,2030-12-21,0,https://phaseindex.cloud.run/biologic/ultomiris-bla761108
+BLA761062,EVENITY,ROMOSOZUMAB-AQQG,AMGEN INC,Endocrinology,Anti-Sclerostin mAb,2019-04-09,2031-04-09,0,https://phaseindex.cloud.run/biologic/evenity-bla761062
+BLA761105,SKYRIZI,RISANKIZUMAB-RZAA,ABBVIE INC,Immunology,Anti-IL-23 mAb,2019-04-23,2031-04-23,1,https://phaseindex.cloud.run/biologic/skyrizi-bla761105
+BLA761137,PADCEV,ENFORTUMAB VEDOTIN-EJFV,ASTELLAS,Oncology,Nectin-4 ADC,2019-12-18,2031-12-18,0,https://phaseindex.cloud.run/biologic/padcev-bla761137
+BLA761139,ENHERTU,FAM-TRASTUZUMAB DERUXTECAN-NXKI,DAIICHI SANKYO,Oncology,HER2 ADC,2019-12-20,2031-12-20,0,https://phaseindex.cloud.run/biologic/enhertu-bla761139
+BLA761115,TRODELVY,SACITUZUMAB GOVITECAN-HZIY,IMMUNOMEDICS INC,Oncology,Trop-2 ADC,2020-04-22,2032-04-22,0,https://phaseindex.cloud.run/biologic/trodelvy-bla761115
+BLA761224,TEZSPIRE,TEZEPELUMAB-EKKO,ASTRAZENECA AB,Pulmonology,Anti-TSLP mAb,2021-12-17,2033-12-17,0,https://phaseindex.cloud.run/biologic/tezspire-bla761224
+BLA761235,VABYSMO,FARICIMAB-SVOA,GENENTECH INC,Ophthalmology,Bispecific VEGF-A/Ang-2,2022-01-28,2034-01-28,0,https://phaseindex.cloud.run/biologic/vabysmo-bla761235
+BLA761269,LEQEMBI,LECANEMAB-IRMB,EISAI INC,Neurology,Anti-Amyloid β mAb,2023-01-06,2035-01-06,1,https://phaseindex.cloud.run/biologic/leqembi-bla761269
+BLA761248,KISUNLA,DONANEMAB-AZBT,ELI LILLY CO,Neurology,Anti-Amyloid β mAb,2024-07-02,2036-07-02,0,https://phaseindex.cloud.run/biologic/kisunla-bla761248

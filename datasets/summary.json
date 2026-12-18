@@ -1,5 +1,6 @@
 {
   "livePlatform": "https://phaseindex.cloud.run",
+  "version": "2.5.0",
   "orangeBook": {
     "ndaAssets": 2835,
     "activeNdaAssets": 2589,
@@ -8,6 +9,18 @@
     "cliffs2026to2030ZeroGeneric": 149,
     "uniqueGenericProtectedIngredients": 1217
   },
+  "ema": {
+    "authorisedHuman": 1575,
+    "innovatorAuthorised": 1171,
+    "biosimilarsAuthorised": 155,
+    "genericsAuthorised": 249,
+    "orphansAuthorised": 161,
+    "atmpAuthorised": 23,
+    "primeAuthorised": 38,
+    "euExclusivityCliffs2026to2030": 245,
+    "euZeroCompCliffs2026to2030": 238
+  },
+  "geographiesCount": 25,
   "biologicsCount": 37,
   "biologicsCliffs2026to2032": 22,
   "secBiotechsTracked": 100,
@@ -1767,5 +1780,5 @@
   ],
   "indicationsCount": 60,
   "totalTrialsGlobal": 616910,
-  "totalTerminatedAcross24": 24470
+  "totalTerminatedAcross60": 24470
 }
