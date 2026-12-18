@@ -1,0 +1,25 @@
+Indication,Therapeutic_Area,Termination_Rate_Pct,Terminated_or_Withdrawn,Completed_Trials,Active_Competing_Trials,Median_Active_Enrollment,Enrollment_Stop_Share,Efficacy_Stop_Share,Safety_Stop_Share,Business_Stop_Share,PhaseIndex_URL
+Non-Small Cell Lung Cancer,Oncology,29.7,1403,3313,2030,124,34%,4%,16%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/non-small-cell-lung-cancer
+Acute Myeloid Leukemia,Oncology,28.7,785,1950,871,80,30%,6%,12%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/acute-myeloid-leukemia
+Melanoma,Oncology,28.6,709,1769,778,90,30%,0%,12%,22%,https://phaseindex-678781695662.us-east1.run.app/indication/melanoma
+Multiple Myeloma,Oncology,26.9,676,1835,932,49,28%,2%,6%,10%,https://phaseindex-678781695662.us-east1.run.app/indication/multiple-myeloma
+Pancreatic Cancer,Oncology,26.7,731,2006,1263,87,32%,2%,4%,14%,https://phaseindex-678781695662.us-east1.run.app/indication/pancreatic-cancer
+Glioblastoma,Oncology,26.6,379,1044,501,80,30%,2%,6%,14%,https://phaseindex-678781695662.us-east1.run.app/indication/glioblastoma
+Crohn's Disease,Immunology,23.6,294,954,428,140,36%,0%,8%,14%,https://phaseindex-678781695662.us-east1.run.app/indication/crohns-disease
+Systemic Lupus Erythematosus,Immunology,23.4,178,583,383,72,32%,4%,8%,20%,https://phaseindex-678781695662.us-east1.run.app/indication/lupus-sle
+Prostate Cancer,Oncology,22.5,1025,3535,1899,150,34%,0%,10%,26%,https://phaseindex-678781695662.us-east1.run.app/indication/prostate-cancer
+Ulcerative Colitis,Immunology,21.8,248,892,402,189,36%,6%,10%,16%,https://phaseindex-678781695662.us-east1.run.app/indication/ulcerative-colitis
+Breast Cancer,Oncology,20.2,1991,7878,3781,160,30%,0%,8%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/breast-cancer
+Heart Failure,Cardiology,18.4,877,3893,1391,520,40%,2%,2%,16%,https://phaseindex-678781695662.us-east1.run.app/indication/heart-failure
+Idiopathic Pulmonary Fibrosis,Pulmonology,18.3,77,344,123,298,28%,10%,8%,10%,https://phaseindex-678781695662.us-east1.run.app/indication/idiopathic-pulmonary-fibrosis
+Alzheimer's Disease,Neurology,15.6,432,2334,893,103,30%,8%,2%,20%,https://phaseindex-678781695662.us-east1.run.app/indication/alzheimers-disease
+MASH / NASH,Hepatology,14.1,155,941,355,120,32%,8%,6%,24%,https://phaseindex-678781695662.us-east1.run.app/indication/mash-nash
+Rheumatoid Arthritis,Immunology,14.1,379,2312,455,140,26%,8%,8%,16%,https://phaseindex-678781695662.us-east1.run.app/indication/rheumatoid-arthritis
+Major Depressive Disorder,Psychiatry,14,367,2254,640,112,50%,4%,2%,20%,https://phaseindex-678781695662.us-east1.run.app/indication/depression-mdd
+Atopic Dermatitis,Immunology,13.9,177,1100,291,200,32%,10%,8%,22%,https://phaseindex-678781695662.us-east1.run.app/indication/atopic-dermatitis
+Chronic Kidney Disease,Nephrology,13.8,528,3311,848,100,30%,4%,4%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/chronic-kidney-disease
+Cystic Fibrosis,Rare Disease,13.8,184,1153,213,120,38%,4%,0%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/cystic-fibrosis
+Parkinson's Disease,Neurology,13.3,413,2703,934,45,28%,6%,10%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/parkinsons-disease
+Plaque Psoriasis,Immunology,10.5,198,1689,330,200,30%,4%,6%,22%,https://phaseindex-678781695662.us-east1.run.app/indication/psoriasis
+Type 2 Diabetes,Metabolic,9.4,829,7986,1333,250,32%,0%,2%,18%,https://phaseindex-678781695662.us-east1.run.app/indication/type-2-diabetes
+Obesity,Metabolic,8.7,905,9485,2320,133,30%,0%,0%,12%,https://phaseindex-678781695662.us-east1.run.app/indication/obesity

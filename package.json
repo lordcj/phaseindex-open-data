@@ -1,0 +1,21 @@
+{
+  "name": "phaseindex-cli",
+  "version": "1.0.0",
+  "description": "Open CLI & datasets for US FDA Orange Book drug patent cliffs, zero-generic opportunities, patent thickets, and ClinicalTrials.gov failure forensics.",
+  "type": "module",
+  "bin": {
+    "phaseindex": "./bin/phaseindex.mjs"
+  },
+  "keywords": [
+    "pharma",
+    "biotech",
+    "fda",
+    "orange-book",
+    "patent-cliff",
+    "clinical-trials",
+    "generics",
+    "bioinformatics",
+    "open-data"
+  ],
+  "license": "MIT"
+}

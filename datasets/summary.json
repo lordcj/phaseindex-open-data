@@ -1,0 +1,1768 @@
+{
+  "livePlatform": "https://phaseindex-678781695662.us-east1.run.app",
+  "orangeBook": {
+    "ndaAssets": 2835,
+    "activeNdaAssets": 2589,
+    "patentOrExclProtectedActive": 1179,
+    "cliffs2026to2030Total": 360,
+    "cliffs2026to2030ZeroGeneric": 149,
+    "uniqueGenericProtectedIngredients": 1217
+  },
+  "cliffsByYear": {
+    "2026": {
+      "total": 53,
+      "zeroGeneric": 14,
+      "withDsPatent": 20,
+      "topDrugs": [
+        {
+          "applNo": "022399",
+          "slug": "horizant-022399",
+          "tradeName": "HORIZANT",
+          "ingredient": "GABAPENTIN ENACARBIL",
+          "applicant": "AZURITY",
+          "primaryLoeDate": "2026-11-10",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203255",
+          "slug": "signifor-lar-kit-203255",
+          "tradeName": "SIGNIFOR LAR KIT",
+          "ingredient": "PASIREOTIDE PAMOATE",
+          "applicant": "RECORDATI RARE",
+          "primaryLoeDate": "2026-12-14",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206256",
+          "slug": "beleodaq-206256",
+          "tradeName": "BELEODAQ",
+          "ingredient": "BELINOSTAT",
+          "applicant": "ACROTECH BIOPHARMA",
+          "primaryLoeDate": "2026-08-10",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "200677",
+          "slug": "signifor-200677",
+          "tradeName": "SIGNIFOR",
+          "ingredient": "PASIREOTIDE DIASPARTATE",
+          "applicant": "RECORDATI RARE",
+          "primaryLoeDate": "2026-12-14",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022108",
+          "slug": "aplenzin-022108",
+          "tradeName": "APLENZIN",
+          "ingredient": "BUPROPION HYDROBROMIDE",
+          "applicant": "BAUSCH",
+          "primaryLoeDate": "2026-06-27",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203441",
+          "slug": "gattex-kit-203441",
+          "tradeName": "GATTEX KIT",
+          "ingredient": "TEDUGLUTIDE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2026-05-16",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022549",
+          "slug": "adasuve-022549",
+          "tradeName": "ADASUVE",
+          "ingredient": "LOXAPINE",
+          "applicant": "NOVA PNEUMA",
+          "primaryLoeDate": "2026-10-23",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210589",
+          "slug": "omegaven-210589",
+          "tradeName": "OMEGAVEN",
+          "ingredient": "FISH OIL TRIGLYCERIDES",
+          "applicant": "FRESENIUS KABI USA",
+          "primaryLoeDate": "2026-07-30",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022058",
+          "slug": "supprelin-la-022058",
+          "tradeName": "SUPPRELIN LA",
+          "ingredient": "HISTRELIN ACETATE",
+          "applicant": "KEENOVA",
+          "primaryLoeDate": "2026-06-16",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "021902",
+          "slug": "veregen-021902",
+          "tradeName": "VEREGEN",
+          "ingredient": "SINECATECHINS",
+          "applicant": "ANI PHARMS",
+          "primaryLoeDate": "2026-10-02",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208711",
+          "slug": "egaten-208711",
+          "tradeName": "EGATEN",
+          "ingredient": "TRICLABENDAZOLE",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2026-02-13",
+          "patentCount": 0,
+          "genericCount": 0
+        },
+        {
+          "applNo": "017031",
+          "slug": "opill-017031",
+          "tradeName": "OPILL",
+          "ingredient": "NORGESTREL",
+          "applicant": "LABORATOIRE HRA",
+          "primaryLoeDate": "2026-07-13",
+          "patentCount": 0,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208288",
+          "slug": "soluprep-s-208288",
+          "tradeName": "SOLUPREP S",
+          "ingredient": "CHLORHEXIDINE GLUCONATE; ISOPROPYL ALCOHOL",
+          "applicant": "SOLVENTUM",
+          "primaryLoeDate": "2026-01-20",
+          "patentCount": 0,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209569",
+          "slug": "tissueblue-209569",
+          "tradeName": "TISSUEBLUE",
+          "ingredient": "BRILLIANT BLUE G",
+          "applicant": "DUTCH OPHTHALMIC",
+          "primaryLoeDate": "2026-12-20",
+          "patentCount": 0,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022416",
+          "slug": "aptiom-022416",
+          "tradeName": "APTIOM",
+          "ingredient": "ESLICARBAZEPINE ACETATE",
+          "applicant": "SUMITOMO PHARMA AM",
+          "primaryLoeDate": "2026-04-21",
+          "patentCount": 7,
+          "genericCount": 9
+        }
+      ]
+    },
+    "2027": {
+      "total": 63,
+      "zeroGeneric": 24,
+      "withDsPatent": 33,
+      "topDrugs": [
+        {
+          "applNo": "203389",
+          "slug": "procysbi-203389",
+          "tradeName": "PROCYSBI",
+          "ingredient": "CYSTEAMINE BITARTRATE",
+          "applicant": "HORIZON",
+          "primaryLoeDate": "2027-01-26",
+          "patentCount": 24,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208558",
+          "slug": "lynparza-208558",
+          "tradeName": "LYNPARZA",
+          "ingredient": "OLAPARIB",
+          "applicant": "ASTRAZENECA",
+          "primaryLoeDate": "2027-09-08",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209482",
+          "slug": "trelegy-ellipta-209482",
+          "tradeName": "TRELEGY ELLIPTA",
+          "ingredient": "FLUTICASONE FUROATE; UMECLIDINIUM BROMIDE; VILANTEROL TRIFENATATE",
+          "applicant": "GLAXOSMITHKLINE",
+          "primaryLoeDate": "2027-12-18",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203975",
+          "slug": "anoro-ellipta-203975",
+          "tradeName": "ANORO ELLIPTA",
+          "ingredient": "UMECLIDINIUM BROMIDE; VILANTEROL TRIFENATATE",
+          "applicant": "GLAXOSMITHKLINE",
+          "primaryLoeDate": "2027-12-18",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217225",
+          "slug": "izervay-217225",
+          "tradeName": "IZERVAY",
+          "ingredient": "AVACINCAPTAD PEGOL SODIUM",
+          "applicant": "ASTELLAS",
+          "primaryLoeDate": "2027-02-14",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213716",
+          "slug": "lupkynis-213716",
+          "tradeName": "LUPKYNIS",
+          "ingredient": "VOCLOSPORIN",
+          "applicant": "AURINIA",
+          "primaryLoeDate": "2027-10-17",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206756",
+          "slug": "stiolto-respimat-206756",
+          "tradeName": "STIOLTO RESPIMAT",
+          "ingredient": "OLODATEROL HYDROCHLORIDE; TIOTROPIUM BROMIDE",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2027-01-19",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "021991",
+          "slug": "zolinza-021991",
+          "tradeName": "ZOLINZA",
+          "ingredient": "VORINOSTAT",
+          "applicant": "MSD SUB MERCK",
+          "primaryLoeDate": "2027-03-11",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "202008",
+          "slug": "amyvid-202008",
+          "tradeName": "AMYVID",
+          "ingredient": "FLORBETAPIR F-18",
+          "applicant": "AVID RADIOPHARMS INC",
+          "primaryLoeDate": "2027-04-30",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212950",
+          "slug": "rukobia-212950",
+          "tradeName": "RUKOBIA",
+          "ingredient": "FOSTEMSAVIR TROMETHAMINE",
+          "applicant": "VIIV HLTHCARE",
+          "primaryLoeDate": "2027-11-19",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206316",
+          "slug": "savaysa-206316",
+          "tradeName": "SAVAYSA",
+          "ingredient": "EDOXABAN TOSYLATE",
+          "applicant": "DAIICHI SANKYO INC",
+          "primaryLoeDate": "2027-04-18",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022247",
+          "slug": "duavee-022247",
+          "tradeName": "DUAVEE",
+          "ingredient": "BAZEDOXIFENE ACETATE; ESTROGENS, CONJUGATED",
+          "applicant": "WYETH PHARMS",
+          "primaryLoeDate": "2027-03-10",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "205382",
+          "slug": "incruse-ellipta-205382",
+          "tradeName": "INCRUSE ELLIPTA",
+          "ingredient": "UMECLIDINIUM BROMIDE",
+          "applicant": "GLAXO GRP ENGLAND",
+          "primaryLoeDate": "2027-12-18",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203108",
+          "slug": "striverdi-respimat-203108",
+          "tradeName": "STRIVERDI RESPIMAT",
+          "ingredient": "OLODATEROL HYDROCHLORIDE",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2027-01-19",
+          "patentCount": 1,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022110",
+          "slug": "vibativ-022110",
+          "tradeName": "VIBATIV",
+          "ingredient": "TELAVANCIN HYDROCHLORIDE",
+          "applicant": "APOTEX",
+          "primaryLoeDate": "2027-01-01",
+          "patentCount": 1,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2028": {
+      "total": 86,
+      "zeroGeneric": 29,
+      "withDsPatent": 32,
+      "topDrugs": [
+        {
+          "applNo": "215309",
+          "slug": "opzelura-215309",
+          "tradeName": "OPZELURA",
+          "ingredient": "RUXOLITINIB PHOSPHATE",
+          "applicant": "INCYTE CORP",
+          "primaryLoeDate": "2028-06-12",
+          "patentCount": 33,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212614",
+          "slug": "trijardy-xr-212614",
+          "tradeName": "TRIJARDY XR",
+          "ingredient": "EMPAGLIFLOZIN; LINAGLIPTIN; METFORMIN HYDROCHLORIDE",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2028-08-01",
+          "patentCount": 28,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206073",
+          "slug": "glyxambi-206073",
+          "tradeName": "GLYXAMBI",
+          "ingredient": "EMPAGLIFLOZIN; LINAGLIPTIN",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2028-08-01",
+          "patentCount": 25,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206111",
+          "slug": "synjardy-206111",
+          "tradeName": "SYNJARDY",
+          "ingredient": "EMPAGLIFLOZIN; METFORMIN HYDROCHLORIDE",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2028-08-01",
+          "patentCount": 25,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208658",
+          "slug": "synjardy-xr-208658",
+          "tradeName": "SYNJARDY XR",
+          "ingredient": "EMPAGLIFLOZIN; METFORMIN HYDROCHLORIDE",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2028-08-01",
+          "patentCount": 25,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203188",
+          "slug": "kalydeco-203188",
+          "tradeName": "KALYDECO",
+          "ingredient": "IVACAFTOR",
+          "applicant": "VERTEX PHARMS",
+          "primaryLoeDate": "2028-06-21",
+          "patentCount": 18,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206500",
+          "slug": "varubi-206500",
+          "tradeName": "VARUBI",
+          "ingredient": "ROLAPITANT HYDROCHLORIDE",
+          "applicant": "TERSERA",
+          "primaryLoeDate": "2028-08-19",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212904",
+          "slug": "fotivda-212904",
+          "tradeName": "FOTIVDA",
+          "ingredient": "TIVOZANIB HYDROCHLORIDE",
+          "applicant": "AVEO PHARMS",
+          "primaryLoeDate": "2028-11-16",
+          "patentCount": 3,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203388",
+          "slug": "erivedge-203388",
+          "tradeName": "ERIVEDGE",
+          "ingredient": "VISMODEGIB",
+          "applicant": "GENENTECH",
+          "primaryLoeDate": "2028-11-11",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203414",
+          "slug": "kazano-203414",
+          "tradeName": "KAZANO",
+          "ingredient": "ALOGLIPTIN BENZOATE; METFORMIN HYDROCHLORIDE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2028-06-27",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022271",
+          "slug": "nesina-022271",
+          "tradeName": "NESINA",
+          "ingredient": "ALOGLIPTIN BENZOATE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2028-06-27",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022426",
+          "slug": "oseni-022426",
+          "tradeName": "OSENI",
+          "ingredient": "ALOGLIPTIN BENZOATE; PIOGLITAZONE HYDROCHLORIDE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2028-06-27",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204629",
+          "slug": "jardiance-204629",
+          "tradeName": "JARDIANCE",
+          "ingredient": "EMPAGLIFLOZIN",
+          "applicant": "BOEHRINGER INGELHEIM",
+          "primaryLoeDate": "2028-08-01",
+          "patentCount": 27,
+          "genericCount": 1
+        },
+        {
+          "applNo": "022051",
+          "slug": "flonase-sensimist-allergy-relief-022051",
+          "tradeName": "FLONASE SENSIMIST ALLERGY RELIEF",
+          "ingredient": "FLUTICASONE FUROATE",
+          "applicant": "HALEON US HOLDINGS",
+          "primaryLoeDate": "2028-07-15",
+          "patentCount": 2,
+          "genericCount": 0
+        },
+        {
+          "applNo": "022252",
+          "slug": "natazia-022252",
+          "tradeName": "NATAZIA",
+          "ingredient": "DIENOGEST; ESTRADIOL VALERATE",
+          "applicant": "BAYER HLTHCARE",
+          "primaryLoeDate": "2028-01-30",
+          "patentCount": 2,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2029": {
+      "total": 80,
+      "zeroGeneric": 37,
+      "withDsPatent": 37,
+      "topDrugs": [
+        {
+          "applNo": "217180",
+          "slug": "jakafi-xr-217180",
+          "tradeName": "JAKAFI XR",
+          "ingredient": "RUXOLITINIB PHOSPHATE",
+          "applicant": "INCYTE CORP",
+          "primaryLoeDate": "2029-03-22",
+          "patentCount": 29,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209500",
+          "slug": "caplyta-209500",
+          "tradeName": "CAPLYTA",
+          "ingredient": "LUMATEPERONE TOSYLATE",
+          "applicant": "INTRA-CELLULAR",
+          "primaryLoeDate": "2029-12-01",
+          "patentCount": 23,
+          "genericCount": 0
+        },
+        {
+          "applNo": "202192",
+          "slug": "jakafi-202192",
+          "tradeName": "JAKAFI",
+          "ingredient": "RUXOLITINIB PHOSPHATE",
+          "applicant": "INCYTE CORP",
+          "primaryLoeDate": "2029-03-22",
+          "patentCount": 16,
+          "genericCount": 0
+        },
+        {
+          "applNo": "203100",
+          "slug": "stribild-203100",
+          "tradeName": "STRIBILD",
+          "ingredient": "COBICISTAT; ELVITEGRAVIR; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2029-09-03",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206940",
+          "slug": "viberzi-206940",
+          "tradeName": "VIBERZI",
+          "ingredient": "ELUXADOLINE",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2029-05-27",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217424",
+          "slug": "zelsuvmi-217424",
+          "tradeName": "ZELSUVMI",
+          "ingredient": "BERDAZIMER SODIUM",
+          "applicant": "LNHC",
+          "primaryLoeDate": "2029-01-05",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204370",
+          "slug": "vraylar-204370",
+          "tradeName": "VRAYLAR",
+          "ingredient": "CARIPRAZINE HYDROCHLORIDE",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2029-09-17",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215168",
+          "slug": "flyrcado-215168",
+          "tradeName": "FLYRCADO",
+          "ingredient": "FLURPIRIDAZ F-18",
+          "applicant": "GE HLTHCARE",
+          "primaryLoeDate": "2029-09-27",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204353",
+          "slug": "invokamet-204353",
+          "tradeName": "INVOKAMET",
+          "ingredient": "CANAGLIFLOZIN; METFORMIN HYDROCHLORIDE",
+          "applicant": "JANSSEN PHARMS",
+          "primaryLoeDate": "2029-02-26",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208462",
+          "slug": "ninlaro-208462",
+          "tradeName": "NINLARO",
+          "ingredient": "IXAZOMIB CITRATE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2029-11-20",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "205879",
+          "slug": "invokamet-xr-205879",
+          "tradeName": "INVOKAMET XR",
+          "ingredient": "CANAGLIFLOZIN; METFORMIN HYDROCHLORIDE",
+          "applicant": "JANSSEN PHARMS",
+          "primaryLoeDate": "2029-02-26",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204042",
+          "slug": "invokana-204042",
+          "tradeName": "INVOKANA",
+          "ingredient": "CANAGLIFLOZIN",
+          "applicant": "JANSSEN PHARMS",
+          "primaryLoeDate": "2029-02-26",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211994",
+          "slug": "dovato-211994",
+          "tradeName": "DOVATO",
+          "ingredient": "DOLUTEGRAVIR SODIUM; LAMIVUDINE",
+          "applicant": "VIIV HLTHCARE",
+          "primaryLoeDate": "2029-12-08",
+          "patentCount": 5,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208171",
+          "slug": "monoferric-208171",
+          "tradeName": "MONOFERRIC",
+          "ingredient": "FERRIC DERISOMALTOSE",
+          "applicant": "PHARMACOSMOS",
+          "primaryLoeDate": "2029-08-14",
+          "patentCount": 5,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204569",
+          "slug": "belsomra-204569",
+          "tradeName": "BELSOMRA",
+          "ingredient": "SUVOREXANT",
+          "applicant": "MERCK SHARP DOHME",
+          "primaryLoeDate": "2029-11-20",
+          "patentCount": 4,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2030": {
+      "total": 78,
+      "zeroGeneric": 45,
+      "withDsPatent": 42,
+      "topDrugs": [
+        {
+          "applNo": "211358",
+          "slug": "orkambi-211358",
+          "tradeName": "ORKAMBI",
+          "ingredient": "IVACAFTOR; LUMACAFTOR",
+          "applicant": "VERTEX PHARMS INC",
+          "primaryLoeDate": "2030-09-20",
+          "patentCount": 42,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212477",
+          "slug": "harvoni-212477",
+          "tradeName": "HARVONI",
+          "ingredient": "LEDIPASVIR; SOFOSBUVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2030-12-11",
+          "patentCount": 31,
+          "genericCount": 0
+        },
+        {
+          "applNo": "207925",
+          "slug": "kalydeco-207925",
+          "tradeName": "KALYDECO",
+          "ingredient": "IVACAFTOR",
+          "applicant": "VERTEX PHARMS INC",
+          "primaryLoeDate": "2030-11-03",
+          "patentCount": 28,
+          "genericCount": 0
+        },
+        {
+          "applNo": "207533",
+          "slug": "aristada-207533",
+          "tradeName": "ARISTADA",
+          "ingredient": "ARIPIPRAZOLE LAUROXIL",
+          "applicant": "ALKERMES INC",
+          "primaryLoeDate": "2030-10-26",
+          "patentCount": 18,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204671",
+          "slug": "sovaldi-204671",
+          "tradeName": "SOVALDI",
+          "ingredient": "SOFOSBUVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2030-12-11",
+          "patentCount": 18,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204114",
+          "slug": "mekinist-204114",
+          "tradeName": "MEKINIST",
+          "ingredient": "TRAMETINIB DIMETHYL SULFOXIDE",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2030-10-15",
+          "patentCount": 16,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210496",
+          "slug": "braftovi-210496",
+          "tradeName": "BRAFTOVI",
+          "ingredient": "ENCORAFENIB",
+          "applicant": "ARRAY BIOPHARMA INC",
+          "primaryLoeDate": "2030-10-11",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206089",
+          "slug": "jatenzo-206089",
+          "tradeName": "JATENZO",
+          "ingredient": "TESTOSTERONE UNDECANOATE",
+          "applicant": "TOLMAR",
+          "primaryLoeDate": "2030-04-12",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210793",
+          "slug": "nuplazid-210793",
+          "tradeName": "NUPLAZID",
+          "ingredient": "PIMAVANSERIN TARTRATE",
+          "applicant": "ACADIA PHARMS INC",
+          "primaryLoeDate": "2030-04-29",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "202806",
+          "slug": "tafinlar-202806",
+          "tradeName": "TAFINLAR",
+          "ingredient": "DABRAFENIB MESYLATE",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2030-10-15",
+          "patentCount": 12,
+          "genericCount": 0
+        },
+        {
+          "applNo": "216993",
+          "slug": "vanflyta-216993",
+          "tradeName": "VANFLYTA",
+          "ingredient": "QUIZARTINIB DIHYDROCHLORIDE",
+          "applicant": "DAIICHI SANKYO INC",
+          "primaryLoeDate": "2030-07-20",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208073",
+          "slug": "xiidra-208073",
+          "tradeName": "XIIDRA",
+          "ingredient": "LIFITEGRAST",
+          "applicant": "BAUSCH AND LOMB INC",
+          "primaryLoeDate": "2030-10-21",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209830",
+          "slug": "aristada-initio-kit-209830",
+          "tradeName": "ARISTADA INITIO KIT",
+          "ingredient": "ARIPIPRAZOLE LAUROXIL",
+          "applicant": "ALKERMES INC",
+          "primaryLoeDate": "2030-10-26",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208051",
+          "slug": "nerlynx-208051",
+          "tradeName": "NERLYNX",
+          "ingredient": "NERATINIB MALEATE",
+          "applicant": "PUMA BIOTECH",
+          "primaryLoeDate": "2030-12-29",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217603",
+          "slug": "xdemvy-217603",
+          "tradeName": "XDEMVY",
+          "ingredient": "LOTILANER",
+          "applicant": "TARSUS",
+          "primaryLoeDate": "2030-01-17",
+          "patentCount": 9,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2031": {
+      "total": 98,
+      "zeroGeneric": 64,
+      "withDsPatent": 55,
+      "topDrugs": [
+        {
+          "applNo": "210491",
+          "slug": "symdeko-copackaged-210491",
+          "tradeName": "SYMDEKO (COPACKAGED)",
+          "ingredient": "IVACAFTOR; IVACAFTOR, TEZACAFTOR",
+          "applicant": "VERTEX PHARMS INC",
+          "primaryLoeDate": "2031-07-10",
+          "patentCount": 26,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209092",
+          "slug": "kisqali-209092",
+          "tradeName": "KISQALI",
+          "ingredient": "RIBOCICLIB SUCCINATE",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2031-11-09",
+          "patentCount": 24,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209935",
+          "slug": "kisqali-femara-co-pack-copackaged-209935",
+          "tradeName": "KISQALI FEMARA CO-PACK (COPACKAGED)",
+          "ingredient": "LETROZOLE; RIBOCICLIB SUCCINATE",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2031-11-09",
+          "patentCount": 22,
+          "genericCount": 0
+        },
+        {
+          "applNo": "204447",
+          "slug": "trintellix-204447",
+          "tradeName": "TRINTELLIX",
+          "ingredient": "VORTIOXETINE HYDROBROMIDE",
+          "applicant": "TAKEDA PHARMS USA",
+          "primaryLoeDate": "2031-06-30",
+          "patentCount": 20,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213378",
+          "slug": "lybalvi-213378",
+          "tradeName": "LYBALVI",
+          "ingredient": "OLANZAPINE; SAMIDORPHAN L-MALATE",
+          "applicant": "ALKERMES INC",
+          "primaryLoeDate": "2031-08-30",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208611",
+          "slug": "baxdela-208611",
+          "tradeName": "BAXDELA",
+          "ingredient": "DELAFLOXACIN MEGLUMINE",
+          "applicant": "MELINTA",
+          "primaryLoeDate": "2031-06-19",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215256",
+          "slug": "wegovy-215256",
+          "tradeName": "WEGOVY",
+          "ingredient": "SEMAGLUTIDE",
+          "applicant": "NOVO",
+          "primaryLoeDate": "2031-12-05",
+          "patentCount": 12,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212888",
+          "slug": "cabenuva-kit-212888",
+          "tradeName": "CABENUVA KIT",
+          "ingredient": "CABOTEGRAVIR; RILPIVIRINE",
+          "applicant": "VIIV HLTHCARE",
+          "primaryLoeDate": "2031-02-04",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209637",
+          "slug": "ozempic-209637",
+          "tradeName": "OZEMPIC",
+          "ingredient": "SEMAGLUTIDE",
+          "applicant": "NOVO",
+          "primaryLoeDate": "2031-12-05",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209776",
+          "slug": "vabomere-209776",
+          "tradeName": "VABOMERE",
+          "ingredient": "MEROPENEM; VABORBACTAM",
+          "applicant": "REMPEX",
+          "primaryLoeDate": "2031-08-29",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210598",
+          "slug": "yupelri-210598",
+          "tradeName": "YUPELRI",
+          "ingredient": "REVEFENACIN",
+          "applicant": "MYLAN IRELAND LTD",
+          "primaryLoeDate": "2031-08-25",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209115",
+          "slug": "rubraca-209115",
+          "tradeName": "RUBRACA",
+          "ingredient": "RUCAPARIB CAMSYLATE",
+          "applicant": "PHARMAAND",
+          "primaryLoeDate": "2031-02-10",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "201444",
+          "slug": "nithiodote-201444",
+          "tradeName": "NITHIODOTE",
+          "ingredient": "SODIUM NITRITE; SODIUM THIOSULFATE",
+          "applicant": "HOPE PHARMS",
+          "primaryLoeDate": "2031-12-24",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208325",
+          "slug": "parsabiv-208325",
+          "tradeName": "PARSABIV",
+          "ingredient": "ETELCALCETIDE",
+          "applicant": "KAI PHARMS INC",
+          "primaryLoeDate": "2031-02-07",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214876",
+          "slug": "zejula-214876",
+          "tradeName": "ZEJULA",
+          "ingredient": "NIRAPARIB TOSYLATE",
+          "applicant": "GLAXOSMITHKLINE",
+          "primaryLoeDate": "2031-03-27",
+          "patentCount": 8,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2032": {
+      "total": 81,
+      "zeroGeneric": 50,
+      "withDsPatent": 49,
+      "topDrugs": [
+        {
+          "applNo": "208341",
+          "slug": "epclusa-208341",
+          "tradeName": "EPCLUSA",
+          "ingredient": "SOFOSBUVIR; VELPATASVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2032-11-16",
+          "patentCount": 30,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210132",
+          "slug": "bijuva-210132",
+          "tradeName": "BIJUVA",
+          "ingredient": "ESTRADIOL; PROGESTERONE",
+          "applicant": "MAYNE PHARMA",
+          "primaryLoeDate": "2032-11-21",
+          "patentCount": 24,
+          "genericCount": 0
+        },
+        {
+          "applNo": "207561",
+          "slug": "genvoya-207561",
+          "tradeName": "GENVOYA",
+          "ingredient": "COBICISTAT; ELVITEGRAVIR; EMTRICITABINE; TENOFOVIR ALAFENAMIDE FUMARATE",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2032-08-15",
+          "patentCount": 18,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210493",
+          "slug": "akynzeo-210493",
+          "tradeName": "AKYNZEO",
+          "ingredient": "FOSNETUPITANT CHLORIDE HYDROCHLORIDE; PALONOSETRON HYDROCHLORIDE",
+          "applicant": "HELSINN HLTHCARE",
+          "primaryLoeDate": "2032-05-23",
+          "patentCount": 12,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212489",
+          "slug": "ongentys-212489",
+          "tradeName": "ONGENTYS",
+          "ingredient": "OPICAPONE",
+          "applicant": "AMNEAL",
+          "primaryLoeDate": "2032-12-12",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213756",
+          "slug": "koselugo-213756",
+          "tradeName": "KOSELUGO",
+          "ingredient": "SELUMETINIB SULFATE",
+          "applicant": "ASTRAZENECA",
+          "primaryLoeDate": "2032-11-19",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211349",
+          "slug": "xospata-211349",
+          "tradeName": "XOSPATA",
+          "ingredient": "GILTERITINIB FUMARATE",
+          "applicant": "ASTELLAS",
+          "primaryLoeDate": "2032-11-28",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211225",
+          "slug": "zykadia-211225",
+          "tradeName": "ZYKADIA",
+          "ingredient": "CERITINIB",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2032-01-18",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "219616",
+          "slug": "avmapki-fakzynja-co-pack-copackaged-219616",
+          "tradeName": "AVMAPKI FAKZYNJA CO-PACK (COPACKAGED)",
+          "ingredient": "AVUTOMETINIB POTASSIUM; DEFACTINIB HYDROCHLORIDE",
+          "applicant": "VERASTEM INC",
+          "primaryLoeDate": "2032-05-08",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206494",
+          "slug": "avycaz-206494",
+          "tradeName": "AVYCAZ",
+          "ingredient": "AVIBACTAM SODIUM; CEFTAZIDIME",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2032-06-15",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214373",
+          "slug": "brenzavvy-214373",
+          "tradeName": "BRENZAVVY",
+          "ingredient": "BEXAGLIFLOZIN",
+          "applicant": "THERACOSBIO",
+          "primaryLoeDate": "2032-05-14",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213591",
+          "slug": "tabrecta-213591",
+          "tradeName": "TABRECTA",
+          "ingredient": "CAPMATINIB HYDROCHLORIDE",
+          "applicant": "NOVARTIS PHARM",
+          "primaryLoeDate": "2032-11-19",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211155",
+          "slug": "copiktra-211155",
+          "tradeName": "COPIKTRA",
+          "ingredient": "DUVELISIB",
+          "applicant": "SECURA",
+          "primaryLoeDate": "2032-09-24",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215244",
+          "slug": "forzinity-215244",
+          "tradeName": "FORZINITY",
+          "ingredient": "ELAMIPRETIDE HYDROCHLORIDE",
+          "applicant": "MIGHTY",
+          "primaryLoeDate": "2032-09-19",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213498",
+          "slug": "ponvory-213498",
+          "tradeName": "PONVORY",
+          "ingredient": "PONESIMOD",
+          "applicant": "VANDA PHARMS INC",
+          "primaryLoeDate": "2032-05-06",
+          "patentCount": 6,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2033": {
+      "total": 79,
+      "zeroGeneric": 43,
+      "withDsPatent": 43,
+      "topDrugs": [
+        {
+          "applNo": "208082",
+          "slug": "austedo-208082",
+          "tradeName": "AUSTEDO",
+          "ingredient": "DEUTETRABENAZINE",
+          "applicant": "TEVA BRANDED PHARM",
+          "primaryLoeDate": "2033-09-18",
+          "patentCount": 28,
+          "genericCount": 0
+        },
+        {
+          "applNo": "216354",
+          "slug": "austedo-xr-216354",
+          "tradeName": "AUSTEDO XR",
+          "ingredient": "DEUTETRABENAZINE",
+          "applicant": "TEVA",
+          "primaryLoeDate": "2033-09-18",
+          "patentCount": 23,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211765",
+          "slug": "ubrelvy-211765",
+          "tradeName": "UBRELVY",
+          "ingredient": "UBROGEPANT",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2033-12-23",
+          "patentCount": 16,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217171",
+          "slug": "syfovre-217171",
+          "tradeName": "SYFOVRE",
+          "ingredient": "PEGCETACOPLAN",
+          "applicant": "APELLIS PHARMS",
+          "primaryLoeDate": "2033-11-15",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214621",
+          "slug": "orgovyx-214621",
+          "tradeName": "ORGOVYX",
+          "ingredient": "RELUGOLIX",
+          "applicant": "SUMITOMO PHARMA AM",
+          "primaryLoeDate": "2033-09-27",
+          "patentCount": 12,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215014",
+          "slug": "empaveli-215014",
+          "tradeName": "EMPAVELI",
+          "ingredient": "PEGCETACOPLAN",
+          "applicant": "APELLIS PHARMS",
+          "primaryLoeDate": "2033-11-15",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "220641",
+          "slug": "lifyorli-copackaged-220641",
+          "tradeName": "LIFYORLI (COPACKAGED)",
+          "ingredient": "RELACORILANT",
+          "applicant": "CORCEPT THERAP",
+          "primaryLoeDate": "2033-05-24",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211192",
+          "slug": "tibsovo-211192",
+          "tradeName": "TIBSOVO",
+          "ingredient": "IVOSIDENIB",
+          "applicant": "SERVIER",
+          "primaryLoeDate": "2033-08-19",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212018",
+          "slug": "balversa-212018",
+          "tradeName": "BALVERSA",
+          "ingredient": "ERDAFITINIB",
+          "applicant": "JANSSEN BIOTECH",
+          "primaryLoeDate": "2033-04-12",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "218197",
+          "slug": "truqap-218197",
+          "tradeName": "TRUQAP",
+          "ingredient": "CAPIVASERTIB",
+          "applicant": "ASTRAZENECA",
+          "primaryLoeDate": "2033-04-16",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214846",
+          "slug": "myfembree-214846",
+          "tradeName": "MYFEMBREE",
+          "ingredient": "ESTRADIOL; NORETHINDRONE ACETATE; RELUGOLIX",
+          "applicant": "SUMITOMO PHARMA AM",
+          "primaryLoeDate": "2033-09-27",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210361",
+          "slug": "qbrexza-210361",
+          "tradeName": "QBREXZA",
+          "ingredient": "GLYCOPYRRONIUM TOSYLATE",
+          "applicant": "JOURNEY",
+          "primaryLoeDate": "2033-02-28",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217785",
+          "slug": "rezdiffra-217785",
+          "tradeName": "REZDIFFRA",
+          "ingredient": "RESMETIROM",
+          "applicant": "MADRIGAL",
+          "primaryLoeDate": "2033-09-17",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217906",
+          "slug": "emblaveo-217906",
+          "tradeName": "EMBLAVEO",
+          "ingredient": "AVIBACTAM SODIUM; AZTREONAM",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2033-02-07",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "211801",
+          "slug": "ibsrela-211801",
+          "tradeName": "IBSRELA",
+          "ingredient": "TENAPANOR HYDROCHLORIDE",
+          "applicant": "ARDELYX INC",
+          "primaryLoeDate": "2033-08-01",
+          "patentCount": 7,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2034": {
+      "total": 66,
+      "zeroGeneric": 41,
+      "withDsPatent": 38,
+      "topDrugs": [
+        {
+          "applNo": "213973",
+          "slug": "qinlock-213973",
+          "tradeName": "QINLOCK",
+          "ingredient": "RIPRETINIB",
+          "applicant": "DECIPHERA PHARMS",
+          "primaryLoeDate": "2034-05-15",
+          "patentCount": 42,
+          "genericCount": 0
+        },
+        {
+          "applNo": "205834",
+          "slug": "harvoni-205834",
+          "tradeName": "HARVONI",
+          "ingredient": "LEDIPASVIR; SOFOSBUVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2034-01-30",
+          "patentCount": 33,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209195",
+          "slug": "vosevi-209195",
+          "tradeName": "VOSEVI",
+          "ingredient": "SOFOSBUVIR; VELPATASVIR; VOXILAPREVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2034-07-17",
+          "patentCount": 32,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206829",
+          "slug": "zerbaxa-206829",
+          "tradeName": "ZERBAXA",
+          "ingredient": "CEFTOLOZANE SULFATE; TAZOBACTAM SODIUM",
+          "applicant": "CUBIST PHARMS LLC",
+          "primaryLoeDate": "2034-05-28",
+          "patentCount": 24,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213051",
+          "slug": "ozempic-213051",
+          "tradeName": "OZEMPIC",
+          "ingredient": "SEMAGLUTIDE",
+          "applicant": "NOVO",
+          "primaryLoeDate": "2034-05-02",
+          "patentCount": 17,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208259",
+          "slug": "rocklatan-208259",
+          "tradeName": "ROCKLATAN",
+          "ingredient": "LATANOPROST; NETARSUDIL DIMESYLATE",
+          "applicant": "ALCON LABS INC",
+          "primaryLoeDate": "2034-03-14",
+          "patentCount": 17,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208254",
+          "slug": "rhopressa-208254",
+          "tradeName": "RHOPRESSA",
+          "ingredient": "NETARSUDIL MESYLATE",
+          "applicant": "ALCON LABS INC",
+          "primaryLoeDate": "2034-03-14",
+          "patentCount": 15,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215192",
+          "slug": "vafseo-215192",
+          "tradeName": "VAFSEO",
+          "ingredient": "VADADUSTAT",
+          "applicant": "AKEBIA",
+          "primaryLoeDate": "2034-11-14",
+          "patentCount": 15,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214012",
+          "slug": "leqvio-214012",
+          "tradeName": "LEQVIO",
+          "ingredient": "INCLISIRAN SODIUM",
+          "applicant": "NOVARTIS",
+          "primaryLoeDate": "2034-08-18",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "208745",
+          "slug": "trulance-208745",
+          "tradeName": "TRULANCE",
+          "ingredient": "PLECANATIDE",
+          "applicant": "SALIX",
+          "primaryLoeDate": "2034-06-05",
+          "patentCount": 10,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212194",
+          "slug": "givlaari-212194",
+          "tradeName": "GIVLAARI",
+          "ingredient": "GIVOSIRAN SODIUM",
+          "applicant": "ALNYLAM PHARMS INC",
+          "primaryLoeDate": "2034-10-03",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212576",
+          "slug": "inqovi-212576",
+          "tradeName": "INQOVI",
+          "ingredient": "CEDAZURIDINE; DECITABINE",
+          "applicant": "TAIHO ONCOLOGY",
+          "primaryLoeDate": "2034-02-12",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "213411",
+          "slug": "tukysa-213411",
+          "tradeName": "TUKYSA",
+          "ingredient": "TUCATINIB",
+          "applicant": "SEAGEN",
+          "primaryLoeDate": "2034-04-17",
+          "patentCount": 7,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212436",
+          "slug": "ibrance-212436",
+          "tradeName": "IBRANCE",
+          "ingredient": "PALBOCICLIB",
+          "applicant": "PFIZER",
+          "primaryLoeDate": "2034-02-08",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209606",
+          "slug": "idhifa-209606",
+          "tradeName": "IDHIFA",
+          "ingredient": "ENASIDENIB MESYLATE",
+          "applicant": "BRISTOL MYERS SQUIBB",
+          "primaryLoeDate": "2034-09-16",
+          "patentCount": 6,
+          "genericCount": 0
+        }
+      ]
+    },
+    "2035": {
+      "total": 69,
+      "zeroGeneric": 40,
+      "withDsPatent": 35,
+      "topDrugs": [
+        {
+          "applNo": "214787",
+          "slug": "veklury-214787",
+          "tradeName": "VEKLURY",
+          "ingredient": "REMDESIVIR",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2035-10-29",
+          "patentCount": 32,
+          "genericCount": 0
+        },
+        {
+          "applNo": "206947",
+          "slug": "lenvima-206947",
+          "tradeName": "LENVIMA",
+          "ingredient": "LENVATINIB MESYLATE",
+          "applicant": "EISAI INC",
+          "primaryLoeDate": "2035-08-26",
+          "patentCount": 20,
+          "genericCount": 0
+        },
+        {
+          "applNo": "209394",
+          "slug": "mavyret-209394",
+          "tradeName": "MAVYRET",
+          "ingredient": "GLECAPREVIR; PIBRENTASVIR",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2035-06-05",
+          "patentCount": 20,
+          "genericCount": 0
+        },
+        {
+          "applNo": "217673",
+          "slug": "brinsupri-217673",
+          "tradeName": "BRINSUPRI",
+          "ingredient": "BRENSOCATIB",
+          "applicant": "INSMED INC",
+          "primaryLoeDate": "2035-03-12",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215092",
+          "slug": "omlonti-215092",
+          "tradeName": "OMLONTI",
+          "ingredient": "OMIDENEPAG ISOPROPYL",
+          "applicant": "OCUVEX THERAP",
+          "primaryLoeDate": "2035-06-10",
+          "patentCount": 14,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210922",
+          "slug": "onpattro-210922",
+          "tradeName": "ONPATTRO",
+          "ingredient": "PATISIRAN SODIUM",
+          "applicant": "ALNYLAM PHARMS INC",
+          "primaryLoeDate": "2035-08-27",
+          "patentCount": 13,
+          "genericCount": 0
+        },
+        {
+          "applNo": "205718",
+          "slug": "akynzeo-205718",
+          "tradeName": "AKYNZEO",
+          "ingredient": "NETUPITANT; PALONOSETRON HYDROCHLORIDE",
+          "applicant": "HELSINN HLTHCARE",
+          "primaryLoeDate": "2035-09-25",
+          "patentCount": 12,
+          "genericCount": 0
+        },
+        {
+          "applNo": "210251",
+          "slug": "biktarvy-210251",
+          "tradeName": "BIKTARVY",
+          "ingredient": "BICTEGRAVIR SODIUM; EMTRICITABINE; TENOFOVIR ALAFENAMIDE FUMARATE",
+          "applicant": "GILEAD SCIENCES INC",
+          "primaryLoeDate": "2035-06-19",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "021064",
+          "slug": "definity-021064",
+          "tradeName": "DEFINITY",
+          "ingredient": "PERFLUTREN",
+          "applicant": "LANTHEUS MEDCL",
+          "primaryLoeDate": "2035-12-28",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "215206",
+          "slug": "qulipta-215206",
+          "tradeName": "QULIPTA",
+          "ingredient": "ATOGEPANT",
+          "applicant": "ABBVIE",
+          "primaryLoeDate": "2035-09-28",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "212306",
+          "slug": "xpovio-212306",
+          "tradeName": "XPOVIO",
+          "ingredient": "SELINEXOR",
+          "applicant": "KARYOPHARM THERAPS",
+          "primaryLoeDate": "2035-08-14",
+          "patentCount": 11,
+          "genericCount": 0
+        },
+        {
+          "applNo": "216834",
+          "slug": "zilbrysq-216834",
+          "tradeName": "ZILBRYSQ",
+          "ingredient": "ZILUCOPLAN SODIUM",
+          "applicant": "UCB INC",
+          "primaryLoeDate": "2035-06-12",
+          "patentCount": 9,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214938",
+          "slug": "voxzogo-214938",
+          "tradeName": "VOXZOGO",
+          "ingredient": "VOSORITIDE",
+          "applicant": "BIOMARIN PHARM",
+          "primaryLoeDate": "2035-06-11",
+          "patentCount": 8,
+          "genericCount": 0
+        },
+        {
+          "applNo": "214907",
+          "slug": "cytalux-214907",
+          "tradeName": "CYTALUX",
+          "ingredient": "PAFOLACIANINE SODIUM",
+          "applicant": "ON TARGET LABS",
+          "primaryLoeDate": "2035-11-29",
+          "patentCount": 6,
+          "genericCount": 0
+        },
+        {
+          "applNo": "219491",
+          "slug": "nuzolvence-219491",
+          "tradeName": "NUZOLVENCE",
+          "ingredient": "ZOLIFLODACIN",
+          "applicant": "ENTASIS THERAP",
+          "primaryLoeDate": "2035-12-12",
+          "patentCount": 6,
+          "genericCount": 0
+        }
+      ]
+    }
+  },
+  "topThickets": [
+    {
+      "applNo": "215430",
+      "slug": "auvelity-215430",
+      "tradeName": "AUVELITY",
+      "ingredient": "BUPROPION HYDROCHLORIDE; DEXTROMETHORPHAN HYDROBROMIDE",
+      "applicant": "AXSOME",
+      "patentCount": 154,
+      "drugSubstancePatentCount": 0,
+      "primaryLoeDate": "2043-11-28",
+      "latestPatentDate": "2043-11-28",
+      "genericCount": 0
+    },
+    {
+      "applNo": "215431",
+      "slug": "symbravo-215431",
+      "tradeName": "SYMBRAVO",
+      "ingredient": "MELOXICAM; RIZATRIPTAN BENZOATE",
+      "applicant": "AXSOME",
+      "patentCount": 97,
+      "drugSubstancePatentCount": 0,
+      "primaryLoeDate": "2045-03-10",
+      "latestPatentDate": "2045-03-10",
+      "genericCount": 0
+    },
+    {
+      "applNo": "210563",
+      "slug": "imbruvica-210563",
+      "tradeName": "IMBRUVICA",
+      "ingredient": "IBRUTINIB",
+      "applicant": "PHARMACYCLICS LLC",
+      "patentCount": 74,
+      "drugSubstancePatentCount": 10,
+      "primaryLoeDate": "2033-10-30",
+      "latestPatentDate": "2036-09-03",
+      "genericCount": 1
+    },
+    {
+      "applNo": "208623",
+      "slug": "galafold-208623",
+      "tradeName": "GALAFOLD",
+      "ingredient": "MIGALASTAT HYDROCHLORIDE",
+      "applicant": "AMICUS THERAP US",
+      "patentCount": 65,
+      "drugSubstancePatentCount": 16,
+      "primaryLoeDate": "2039-03-17",
+      "latestPatentDate": "2042-01-11",
+      "genericCount": 0
+    },
+    {
+      "applNo": "202057",
+      "slug": "vascepa-202057",
+      "tradeName": "VASCEPA",
+      "ingredient": "ICOSAPENT ETHYL",
+      "applicant": "AMARIN PHARMS",
+      "patentCount": 61,
+      "drugSubstancePatentCount": 0,
+      "primaryLoeDate": "2033-06-28",
+      "latestPatentDate": "2033-06-28",
+      "genericCount": 11
+    },
+    {
+      "applNo": "206038",
+      "slug": "orkambi-206038",
+      "tradeName": "ORKAMBI",
+      "ingredient": "IVACAFTOR; LUMACAFTOR",
+      "applicant": "VERTEX PHARMS INC",
+      "patentCount": 46,
+      "drugSubstancePatentCount": 5,
+      "primaryLoeDate": "2030-09-20",
+      "latestPatentDate": "2031-06-11",
+      "genericCount": 0
+    },
+    {
+      "applNo": "211675",
+      "slug": "rinvoq-211675",
+      "tradeName": "RINVOQ",
+      "ingredient": "UPADACITINIB",
+      "applicant": "ABBVIE",
+      "patentCount": 45,
+      "drugSubstancePatentCount": 10,
+      "primaryLoeDate": "2036-10-17",
+      "latestPatentDate": "2038-03-09",
+      "genericCount": 0
+    },
+    {
+      "applNo": "213973",
+      "slug": "qinlock-213973",
+      "tradeName": "QINLOCK",
+      "ingredient": "RIPRETINIB",
+      "applicant": "DECIPHERA PHARMS",
+      "patentCount": 42,
+      "drugSubstancePatentCount": 2,
+      "primaryLoeDate": "2034-05-15",
+      "latestPatentDate": "2042-10-06",
+      "genericCount": 0
+    },
+    {
+      "applNo": "211230",
+      "slug": "sunosi-211230",
+      "tradeName": "SUNOSI",
+      "ingredient": "SOLRIAMFETOL HYDROCHLORIDE",
+      "applicant": "AXSOME MALTA",
+      "patentCount": 42,
+      "drugSubstancePatentCount": 1,
+      "primaryLoeDate": "2038-11-01",
+      "latestPatentDate": "2042-12-30",
+      "genericCount": 1
+    },
+    {
+      "applNo": "217660",
+      "slug": "trikafta-copackaged-217660",
+      "tradeName": "TRIKAFTA (COPACKAGED)",
+      "ingredient": "ELEXACAFTOR, IVACAFTOR, TEZACAFTOR; IVACAFTOR",
+      "applicant": "VERTEX PHARMS INC",
+      "patentCount": 34,
+      "drugSubstancePatentCount": 12,
+      "primaryLoeDate": "2037-12-08",
+      "latestPatentDate": "2038-07-17",
+      "genericCount": 0
+    },
+    {
+      "applNo": "215309",
+      "slug": "opzelura-215309",
+      "tradeName": "OPZELURA",
+      "ingredient": "RUXOLITINIB PHOSPHATE",
+      "applicant": "INCYTE CORP",
+      "patentCount": 33,
+      "drugSubstancePatentCount": 3,
+      "primaryLoeDate": "2028-06-12",
+      "latestPatentDate": "2041-05-05",
+      "genericCount": 0
+    },
+    {
+      "applNo": "214755",
+      "slug": "lumryz-214755",
+      "tradeName": "LUMRYZ",
+      "ingredient": "SODIUM OXYBATE",
+      "applicant": "ALKERMES INC",
+      "patentCount": 33,
+      "drugSubstancePatentCount": 0,
+      "primaryLoeDate": "2042-03-16",
+      "latestPatentDate": "2042-03-16",
+      "genericCount": 2
+    },
+    {
+      "applNo": "210365",
+      "slug": "epidiolex-210365",
+      "tradeName": "EPIDIOLEX",
+      "ingredient": "CANNABIDIOL",
+      "applicant": "JAZZ PHARMS RES",
+      "patentCount": 33,
+      "drugSubstancePatentCount": 3,
+      "primaryLoeDate": "2039-04-26",
+      "latestPatentDate": "2042-09-24",
+      "genericCount": 0
+    },
+    {
+      "applNo": "218730",
+      "slug": "alyftrek-218730",
+      "tradeName": "ALYFTREK",
+      "ingredient": "DEUTIVACAFTOR; TEZACAFTOR; VANZACAFTOR CALCIUM",
+      "applicant": "VERTEX PHARMS INC",
+      "patentCount": 33,
+      "drugSubstancePatentCount": 14,
+      "primaryLoeDate": "2040-08-13",
+      "latestPatentDate": "2043-01-10",
+      "genericCount": 0
+    },
+    {
+      "applNo": "202293",
+      "slug": "farxiga-202293",
+      "tradeName": "FARXIGA",
+      "ingredient": "DAPAGLIFLOZIN",
+      "applicant": "ASTRAZENECA AB",
+      "patentCount": 33,
+      "drugSubstancePatentCount": 2,
+      "primaryLoeDate": "2029-12-16",
+      "latestPatentDate": "2041-10-01",
+      "genericCount": 14
+    }
+  ],
+  "indicationsCount": 24,
+  "totalTrialsGlobal": 616910,
+  "totalTerminatedAcross24": 13940
+}

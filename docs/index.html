@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>State of US Drug Patent Cliffs &amp; Clinical Trial Failures (Dec 2026) — PhaseIndex Open Data</title>
+  <meta name="description" content="Empirical analysis of 49,166 FDA Orange Book records, 360 upcoming 2026–2030 patent cliffs (149 zero-generic), top 30 patent thickets, and 13,940 terminated clinical trials." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f7f6f2; --surface:#fff; --border:#e3dfd5; --ink:#14191f; --muted:#525b65; --forest:#0f5132; --crimson:#b42318; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.6; }
+    .wrap { max-width:940px; margin:0 auto; padding:40px 24px 72px; }
+    .kicker { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--forest); }
+    h1 { font-family:'Newsreader',serif; font-size:clamp(30px,4vw,44px); line-height:1.12; margin:10px 0 14px; letter-spacing:-0.02em; }
+    h2 { font-family:'Newsreader',serif; font-size:24px; margin:34px 0 10px; }
+    p { color:var(--muted); font-size:15.5px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 28px; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:6px; text-decoration:none; font-weight:600; font-size:14px; }
+    .btn-p { background:var(--forest); color:#fff; }
+    .btn-s { background:var(--surface); color:var(--ink); border:1px solid #cfc9bc; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:22px 0; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px 18px; }
+    .label { font-family:'JetBrains Mono',monospace; font-size:10.5px; text-transform:uppercase; color:var(--muted); }
+    .val { font-family:'JetBrains Mono',monospace; font-size:26px; font-weight:600; margin:4px 0; }
+    table { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--border); border-radius:8px; overflow:hidden; font-size:13.5px; margin:14px 0 24px; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--muted); background:#f1efe9; }
+    .mono { font-family:'JetBrains Mono',monospace; }
+    a.link { color:var(--forest); font-weight:600; text-decoration:none; }
+    a.link:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker">PHASEINDEX OPEN EMPIRICAL REPORT · DEC 2026</div>
+    <h1>US Drug Patent Cliffs, Patent Thickets &amp; Clinical Trial Failure Forensics</h1>
+    <p>An open, reproducible empirical audit of <strong>49,166 US FDA Orange Book product listings</strong>, <strong>22,833 active patents</strong>, and <strong>616,910 ClinicalTrials.gov v2 studies</strong>. Built so biotech teams, generics/API manufacturers, CROs, and analysts can inspect verified primary-source records without a $50,000 enterprise contract.</p>
+    <div class="cta-row">
+      <a class="btn btn-p" href="https://phaseindex-678781695662.us-east1.run.app">Launch Live PhaseIndex Platform &rarr;</a>
+      <a class="btn btn-s" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2027">Explore 2027 Patent Cliffs</a>
+      <a class="btn btn-s" href="https://phaseindex-678781695662.us-east1.run.app/stress-test">Protocol Competition Stress-Tester</a>
+      <a class="btn btn-s" href="https://github.com/lordcj/phaseindex-open-data">Download Raw CSVs on GitHub</a>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="label">2026–2030 Patent Cliffs</div><div class="val">360</div><div class="label">Active NDA drugs reaching LOE</div></div>
+      <div class="card"><div class="label">Zero-Generic Opportunities</div><div class="val" style="color:var(--forest)">149</div><div class="label">41.4% have 0 approved ANDAs</div></div>
+      <div class="card"><div class="label">Deepest Patent Thicket</div><div class="val">154</div><div class="label">Auvelity (0 Drug Substance pat.)</div></div>
+      <div class="card"><div class="label">Terminated Trials Audited</div><div class="val" style="color:var(--crimson)">13,940</div><div class="label">Across 24 major indications</div></div>
+    </div>
+
+    <h2>1. The 2026–2032 FDA Patent Cliff Wave</h2>
+    <table>
+      <thead><tr><th>LOE Year</th><th>Active NDA Cliffs</th><th>Zero-Generic Gaps</th><th>Core Drug Substance Cliffs</th><th>Interactive Report</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2026</td><td class="mono">53</td><td class="mono">14</td><td class="mono">20</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2026">Inspect 2026 &rarr;</a></td></tr>
+        <tr><td class="mono">2027</td><td class="mono">63</td><td class="mono">24</td><td class="mono">33</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2027">Inspect 2027 &rarr;</a></td></tr>
+        <tr><td class="mono">2028</td><td class="mono">86</td><td class="mono">29</td><td class="mono">32</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2028">Inspect 2028 &rarr;</a></td></tr>
+        <tr><td class="mono">2029</td><td class="mono">80</td><td class="mono">37</td><td class="mono">37</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2029">Inspect 2029 &rarr;</a></td></tr>
+        <tr><td class="mono">2030</td><td class="mono">78</td><td class="mono">45</td><td class="mono">42</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2030">Inspect 2030 &rarr;</a></td></tr>
+        <tr><td class="mono">2031</td><td class="mono">98</td><td class="mono">64</td><td class="mono">55</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2031">Inspect 2031 &rarr;</a></td></tr>
+        <tr><td class="mono">2032</td><td class="mono">81</td><td class="mono">50</td><td class="mono">49</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/patent-cliffs/2032">Inspect 2032 &rarr;</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. America's Top Active Small-Molecule Patent Thickets</h2>
+    <table>
+      <thead><tr><th>Rank</th><th>Trade Name</th><th>Sponsor</th><th>Active Patents (DS)</th><th>Latest Patent</th><th>Generics</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">1</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/auvelity">Auvelity</a></td><td>Axsome</td><td class="mono">154 (0 DS)</td><td class="mono">2043-11-28</td><td class="mono">0</td></tr>
+        <tr><td class="mono">2</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/symbravo">Symbravo</a></td><td>Axsome</td><td class="mono">97 (0 DS)</td><td class="mono">2045-03-10</td><td class="mono">0</td></tr>
+        <tr><td class="mono">3</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/imbruvica">Imbruvica</a></td><td>Pharmacyclics / AbbVie</td><td class="mono">74 (10 DS)</td><td class="mono">2036-09-03</td><td class="mono">1</td></tr>
+        <tr><td class="mono">4</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/galafold">Galafold</a></td><td>Amicus</td><td class="mono">65 (16 DS)</td><td class="mono">2042-01-11</td><td class="mono">0</td></tr>
+        <tr><td class="mono">5</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/vascepa">Vascepa</a></td><td>Amarin</td><td class="mono">61 (0 DS)</td><td class="mono">2033-06-28</td><td class="mono">11</td></tr>
+        <tr><td class="mono">6</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/orkambi">Orkambi</a></td><td>Vertex</td><td class="mono">46 (5 DS)</td><td class="mono">2031-06-11</td><td class="mono">0</td></tr>
+        <tr><td class="mono">7</td><td><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/drug/rinvoq">Rinvoq</a></td><td>AbbVie</td><td class="mono">45 (10 DS)</td><td class="mono">2038-03-09</td><td class="mono">0</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Clinical Trial Termination Rates (Highest-Risk Indications)</h2>
+    <p>Oncology dominates clinical trial attrition: <strong>Non-Small Cell Lung Cancer (29.7%)</strong>, <strong>Acute Myeloid Leukemia (28.7%)</strong>, <strong>Melanoma (28.6%)</strong>, <strong>Multiple Myeloma (26.9%)</strong>, <strong>Pancreatic Cancer (26.7%)</strong>, and <strong>Glioblastoma (26.6%)</strong>. By contrast, metabolic indications show far lower historical termination rates (<strong>Obesity 8.7%</strong>, <strong>Type 2 Diabetes 9.4%</strong>).</p>
+    <p><a class="link" href="https://phaseindex-678781695662.us-east1.run.app/indication/non-small-cell-lung-cancer">Explore full 24-indication Clinical Trial Failure Forensics &rarr;</a></p>
+  </main>
+</body>
+</html>
